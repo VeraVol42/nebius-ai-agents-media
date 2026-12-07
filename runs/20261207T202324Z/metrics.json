@@ -1,0 +1,104 @@
+{
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "gpu": "L40S",
+  "mode": "endpoint",
+  "settings": {
+    "seed": 7,
+    "size": "1024x1024",
+    "steps": 20,
+    "guidance": 4.5
+  },
+  "fixed_s_startup_plus_load": 184.3,
+  "fixed_measured_from": "endpoint logs: 'Provisioning resources' 22:22:37.664 -> 'Started server' 22:24:53.590 -> 'ready in 48.4s' 22:25:41.952 (UTC+2)",
+  "latency_s": [
+    6.2771,
+    2.4665,
+    2.4569,
+    2.3859,
+    2.4348,
+    2.5946,
+    2.4889,
+    2.3883,
+    2.433,
+    2.4569
+  ],
+  "median_s": 2.457,
+  "first_s": 6.2771,
+  "price_per_hour_usd": 0.76,
+  "price_source": "console cost estimate, compute only, preemptible L40S gpu-l40s-a 1gpu-8vcpu-32gb eu-north1, 2026-12-07",
+  "fixed_cost_F_usd": 0.03891,
+  "cost_per_asset_c_usd": 0.000519,
+  "projected_cost_per_asset_usd": {
+    "1": 0.039432,
+    "10": 0.00441,
+    "100": 0.000908,
+    "1000": 0.000558
+  },
+  "created_at": "2026-12-07T20:23:24.127334+00:00",
+  "ready_at": "2026-12-07T20:25:44.070580+00:00",
+  "end_at": "2026-12-07T20:26:12.472875+00:00",
+  "assets": [
+    {
+      "file": "asset-00.png",
+      "prompt": "A cute little purple baby dragon mascot named Imugi, kawaii chibi pixel art style. Oversized rounded head, small chubby body, short rounded paws, two small cream-colored horns, pink bat-like wings, a pastel peach segmented belly, and a curved purple tail. Large expressive sparkling eyes, rosy pink cheeks, and an adorable playful smile. Thick dark purple pixelated outlines, vibrant lavender and magenta color palette, soft pixel shading, warm pastel highlights. Cozy fantasy RPG aesthetic, charming retro video game character, expressive personality, clean recognizable silhouette, detailed 2D pixel art sprite. Full-body character, neutral standing pose, plain background, no accessories",
+      "seed": 1,
+      "sha256": "cb5ecec21ae393609704ae873ae9ab7781d1f6d258b97e5c96917b5c2da88742"
+    },
+    {
+      "file": "asset-01.png",
+      "prompt": "A cute little purple baby dragon mascot named Imugi, kawaii chibi pixel art style. Oversized rounded head, small chubby body, short rounded paws, two small cream-colored horns, pink bat-like wings, a pastel peach segmented belly, and a curved purple tail. Large expressive sparkling eyes, rosy pink cheeks, and an adorable playful smile. Thick dark purple pixelated outlines, vibrant lavender and magenta color palette, soft pixel shading, warm pastel highlights. Cozy fantasy RPG aesthetic, charming retro video game character, expressive personality, clean recognizable silhouette, detailed 2D pixel art sprite. Full-body character, neutral standing pose, plain background, no accessories",
+      "seed": 2,
+      "sha256": "89799597a0aeb7b2f2e88b7c056438959271b2925516c92ad1216161462d3b6c"
+    },
+    {
+      "file": "asset-02.png",
+      "prompt": "A cute little purple baby dragon mascot named Imugi, kawaii chibi pixel art style. Oversized rounded head, small chubby body, short rounded paws, two small cream-colored horns, pink bat-like wings, a pastel peach segmented belly, and a curved purple tail. Large expressive sparkling eyes, rosy pink cheeks, and an adorable playful smile. Thick dark purple pixelated outlines, vibrant lavender and magenta color palette, soft pixel shading, warm pastel highlights. Cozy fantasy RPG aesthetic, charming retro video game character, expressive personality, clean recognizable silhouette, detailed 2D pixel art sprite. Full-body character, neutral standing pose, plain background, no accessories",
+      "seed": 3,
+      "sha256": "55ca3e3ae2c97c1488110cc79257d347d0003d3fa90d426011361b69745cba9c"
+    },
+    {
+      "file": "asset-03.png",
+      "prompt": "A cute little purple baby dragon mascot named Imugi, kawaii chibi pixel art style. Oversized rounded head, small chubby body, short rounded paws, two small cream-colored horns, pink bat-like wings, a pastel peach segmented belly, and a curved purple tail. Large expressive sparkling eyes, rosy pink cheeks, and an adorable playful smile. Thick dark purple pixelated outlines, vibrant lavender and magenta color palette, soft pixel shading, warm pastel highlights. Cozy fantasy RPG aesthetic, charming retro video game character, expressive personality, clean recognizable silhouette, detailed 2D pixel art sprite. Full-body character, neutral standing pose, plain background, no accessories",
+      "seed": 4,
+      "sha256": "e231ae1dab46df6b7edc6f48cc9de782daaa54fb3a1989436325a70f57e1633d"
+    },
+    {
+      "file": "asset-04.png",
+      "prompt": "A cute little purple baby dragon mascot named Imugi, kawaii chibi pixel art style. Oversized rounded head, small chubby body, short rounded paws, two small cream-colored horns, pink bat-like wings, a pastel peach segmented belly, and a curved purple tail. Large expressive sparkling eyes, rosy pink cheeks, and an adorable playful smile. Thick dark purple pixelated outlines, vibrant lavender and magenta color palette, soft pixel shading, warm pastel highlights. Cozy fantasy RPG aesthetic, charming retro video game character, expressive personality, clean recognizable silhouette, detailed 2D pixel art sprite. Full-body character, neutral standing pose, plain background, no accessories",
+      "seed": 5,
+      "sha256": "d426bc533ebe3f5df8b857e5b810276f6ecc1d42ad4994b706a8b6862fa825b5"
+    },
+    {
+      "file": "asset-05.png",
+      "prompt": "A cute little purple baby dragon mascot named Imugi, kawaii chibi pixel art style. Oversized rounded head, small chubby body, short rounded paws, two small cream-colored horns, pink bat-like wings, a pastel peach segmented belly, and a curved purple tail. Large expressive sparkling eyes, rosy pink cheeks, and an adorable playful smile. Thick dark purple pixelated outlines, vibrant lavender and magenta color palette, soft pixel shading, warm pastel highlights. Cozy fantasy RPG aesthetic, charming retro video game character, expressive personality, clean recognizable silhouette, detailed 2D pixel art sprite. Full-body character, neutral standing pose, plain background, no accessories",
+      "seed": 6,
+      "sha256": "b9adb9d59d16992ff299f2c6ad351ecdd646da28fce619c358d97065351ebb5b"
+    },
+    {
+      "file": "asset-06.png",
+      "prompt": "A cute little purple baby dragon mascot named Imugi, kawaii chibi pixel art style. Oversized rounded head, small chubby body, short rounded paws, two small cream-colored horns, pink bat-like wings, a pastel peach segmented belly, and a curved purple tail. Large expressive sparkling eyes, rosy pink cheeks, and an adorable playful smile. Thick dark purple pixelated outlines, vibrant lavender and magenta color palette, soft pixel shading, warm pastel highlights. Cozy fantasy RPG aesthetic, charming retro video game character, expressive personality, clean recognizable silhouette, detailed 2D pixel art sprite. Full-body character, neutral standing pose, plain background, no accessories",
+      "seed": 7,
+      "sha256": "11c61a8ae073fd316a59d5d391fdce0b68a66799b4af95aaf6ff61fb04920de4"
+    },
+    {
+      "file": "asset-07.png",
+      "prompt": "A cute little purple baby dragon mascot named Imugi, kawaii chibi pixel art style. Oversized rounded head, small chubby body, short rounded paws, two small cream-colored horns, pink bat-like wings, a pastel peach segmented belly, and a curved purple tail. Large expressive sparkling eyes, rosy pink cheeks, and an adorable playful smile. Thick dark purple pixelated outlines, vibrant lavender and magenta color palette, soft pixel shading, warm pastel highlights. Cozy fantasy RPG aesthetic, charming retro video game character, expressive personality, clean recognizable silhouette, detailed 2D pixel art sprite. Full-body character, neutral standing pose, plain background, no accessories",
+      "seed": 8,
+      "sha256": "e7b811136e1101b7cf0088c770640b8ef1c4d96cc738334e64c966be4bf58aa2"
+    },
+    {
+      "file": "asset-08.png",
+      "prompt": "A cute little purple baby dragon mascot named Imugi, kawaii chibi pixel art style. Oversized rounded head, small chubby body, short rounded paws, two small cream-colored horns, pink bat-like wings, a pastel peach segmented belly, and a curved purple tail. Large expressive sparkling eyes, rosy pink cheeks, and an adorable playful smile. Thick dark purple pixelated outlines, vibrant lavender and magenta color palette, soft pixel shading, warm pastel highlights. Cozy fantasy RPG aesthetic, charming retro video game character, expressive personality, clean recognizable silhouette, detailed 2D pixel art sprite. Full-body character, neutral standing pose, plain background, no accessories",
+      "seed": 9,
+      "sha256": "175cca03cf45b3c616b87cd8ab4fc1ba0729c387762ddc3bf42d6f3519dec49b"
+    },
+    {
+      "file": "asset-09.png",
+      "prompt": "A cute little purple baby dragon mascot named Imugi, kawaii chibi pixel art style. Oversized rounded head, small chubby body, short rounded paws, two small cream-colored horns, pink bat-like wings, a pastel peach segmented belly, and a curved purple tail. Large expressive sparkling eyes, rosy pink cheeks, and an adorable playful smile. Thick dark purple pixelated outlines, vibrant lavender and magenta color palette, soft pixel shading, warm pastel highlights. Cozy fantasy RPG aesthetic, charming retro video game character, expressive personality, clean recognizable silhouette, detailed 2D pixel art sprite. Full-body character, neutral standing pose, plain background, no accessories",
+      "seed": 10,
+      "sha256": "664fe0156ca7720499894bb0a61f0d2542c36fbc33e80be1a3c46a2fb632ce3a"
+    }
+  ],
+  "startup_s": 135.9,
+  "load_s": 48.4
+}
