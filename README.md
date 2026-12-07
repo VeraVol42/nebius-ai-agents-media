@@ -47,7 +47,7 @@ The idea: a mascot has to look the same everywhere, so I used one prompt with 10
 
 Cost lesson: startup (136 s) + model load (48 s) cost as much as 75 generations, so batching is everything.
 
-My code: https://github.com/VeraVol42/nebius-media-hw1
+My code: https://github.com/VeraVol42/nebius-ai-agents-media
 
 @DataTalksClub @Nebius
 ```
