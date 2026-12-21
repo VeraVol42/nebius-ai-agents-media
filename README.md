@@ -1,4 +1,4 @@
-# Production AI Agents for Generative Media — homework
+# Production AI Agents for Generative Media 
 
 DataTalksClub course, 2026 cohort. Runs on Nebius Serverless AI.
 
