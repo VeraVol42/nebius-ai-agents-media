@@ -1,0 +1,52 @@
+{
+  "records": 200,
+  "completed_records": 200,
+  "outcome": "completed",
+  "job_ids": [
+    "aijob-e00hthp7w2qnce0265",
+    "aijob-e00jp7w861xba02mxf",
+    "aijob-e00tak395xf23s16yw",
+    "aijob-e00qfpfsnsx9a4ze0g",
+    "aijob-e00qqnrrt63bsdjqj0",
+    "aijob-e00krxzb0qx7rba90a",
+    "aijob-e00pkkmejr3vdcmdc8",
+    "aijob-e00dxvz0h1kypkf5sa",
+    "aijob-e00tpjajwhaq4qk9w4",
+    "aijob-e00h55qzhsv4xzvfak"
+  ],
+  "peak_parallel_jobs": 4,
+  "actual_wall_min": 22.19,
+  "total_cost_usd": 2.2858,
+  "accepted_illustrations": 101,
+  "reviewed_illustrations": 200,
+  "completed_before_interruption": [
+    "k01",
+    "k02",
+    "k03",
+    "k04",
+    "k05"
+  ],
+  "generated_on_resume": [
+    "k06",
+    "k07",
+    "k08",
+    "k09",
+    "k10",
+    "k11",
+    "k12",
+    "k13",
+    "k14",
+    "k15",
+    "k16",
+    "k17",
+    "k18",
+    "k19",
+    "k20",
+    "k21",
+    "k22",
+    "k23",
+    "k24",
+    "k25"
+  ],
+  "regenerated_count": 0
+}

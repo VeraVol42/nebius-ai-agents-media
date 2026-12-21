@@ -1,0 +1,3803 @@
+{
+  "run_id": "hw3-imugi-200",
+  "first_submission": "2026-12-21T14:04:04.993778+00:00",
+  "ended": "2026-12-21T14:26:16.540062+00:00",
+  "limits": {
+    "budget_usd": 3.5,
+    "deadline_min": 60,
+    "min_pass_rate": 0.25
+  },
+  "spot_usd_per_hour": 1.9,
+  "gpu_usd": 2.2725,
+  "judge_usd": 0.0133,
+  "originals_unchanged": true,
+  "redrawn_ids": [],
+  "jobs": {
+    "g1-first": {
+      "id": "aijob-e00hthp7w2qnce0265",
+      "state": "CANCELLED",
+      "orders": 25,
+      "created": "2026-12-21T14:04:04.993778+00:00",
+      "finished": "2026-12-21T14:12:31.603131+00:00",
+      "seconds": 506.6,
+      "pictures": 5
+    },
+    "g2": {
+      "id": "aijob-e00jp7w861xba02mxf",
+      "state": "COMPLETED",
+      "orders": 25,
+      "created": "2026-12-21T14:04:13.764647+00:00",
+      "finished": "2026-12-21T14:12:11.752156+00:00",
+      "seconds": 478.0,
+      "pictures": 25
+    },
+    "g3": {
+      "id": "aijob-e00tak395xf23s16yw",
+      "state": "COMPLETED",
+      "orders": 25,
+      "created": "2026-12-21T14:04:21.969634+00:00",
+      "finished": "2026-12-21T14:11:36.641061+00:00",
+      "seconds": 434.7,
+      "pictures": 25
+    },
+    "g4": {
+      "id": "aijob-e00qfpfsnsx9a4ze0g",
+      "state": "FAILED",
+      "orders": 25,
+      "created": "2026-12-21T14:04:29.997092+00:00",
+      "finished": "2026-12-21T14:11:18.283334+00:00",
+      "seconds": 408.3,
+      "pictures": 0
+    },
+    "g4-retry1": {
+      "id": "aijob-e00qqnrrt63bsdjqj0",
+      "state": "COMPLETED",
+      "orders": 25,
+      "created": "2026-12-21T14:11:24.019079+00:00",
+      "finished": "2026-12-21T14:18:13.069320+00:00",
+      "seconds": 409.1,
+      "pictures": 25
+    },
+    "g5": {
+      "id": "aijob-e00krxzb0qx7rba90a",
+      "state": "COMPLETED",
+      "orders": 25,
+      "created": "2026-12-21T14:11:53.397743+00:00",
+      "finished": "2026-12-21T14:18:44.367009+00:00",
+      "seconds": 411.0,
+      "pictures": 25
+    },
+    "g6": {
+      "id": "aijob-e00pkkmejr3vdcmdc8",
+      "state": "COMPLETED",
+      "orders": 25,
+      "created": "2026-12-21T14:12:27.593958+00:00",
+      "finished": "2026-12-21T14:19:26.092082+00:00",
+      "seconds": 418.5,
+      "pictures": 25
+    },
+    "g1-resume": {
+      "id": "aijob-e00dxvz0h1kypkf5sa",
+      "state": "COMPLETED",
+      "orders": 20,
+      "created": "2026-12-21T14:12:43.603543+00:00",
+      "finished": "2026-12-21T14:19:39.553786+00:00",
+      "seconds": 416.0,
+      "pictures": 20
+    },
+    "g7": {
+      "id": "aijob-e00tpjajwhaq4qk9w4",
+      "state": "COMPLETED",
+      "orders": 25,
+      "created": "2026-12-21T14:18:34.998343+00:00",
+      "finished": "2026-12-21T14:25:31.111416+00:00",
+      "seconds": 416.1,
+      "pictures": 25
+    },
+    "g8": {
+      "id": "aijob-e00h55qzhsv4xzvfak",
+      "state": "COMPLETED",
+      "orders": 25,
+      "created": "2026-12-21T14:19:04.312610+00:00",
+      "finished": "2026-12-21T14:25:51.965834+00:00",
+      "seconds": 407.7,
+      "pictures": 25
+    }
+  },
+  "pictures": {
+    "g1-first": {
+      "k01": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-first/cards/k01/illustration.png",
+        "sha256": "8de6a5080a4b6eeff6c5e9af405409cd91a00397d21ca0fb8457db2955bd1a9d",
+        "last_modified": "2026-12-21T14:10:49+00:00"
+      },
+      "k02": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-first/cards/k02/illustration.png",
+        "sha256": "7b3f1d5d4bac00b7520be9faa59a162e099118e8e24a7a4d8b04ac4e4853fffa",
+        "last_modified": "2026-12-21T14:10:50+00:00"
+      },
+      "k03": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-first/cards/k03/illustration.png",
+        "sha256": "ec167dd06176e88718246e434efebf1879706c4152bf35eb590f71b51f22b490",
+        "last_modified": "2026-12-21T14:10:50+00:00"
+      },
+      "k04": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-first/cards/k04/illustration.png",
+        "sha256": "d1160b678d26532f2a4083015efb739500eb95c7ed9d3dd99aaf6a398de6351e",
+        "last_modified": "2026-12-21T14:10:51+00:00"
+      },
+      "k05": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-first/cards/k05/illustration.png",
+        "sha256": "47848271b5ec37cf3e8171176032e5b2ab2ecc545b0ba4252464ee02156fe497",
+        "last_modified": "2026-12-21T14:10:52+00:00"
+      }
+    },
+    "g2": {
+      "k26": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k26/illustration.png",
+        "sha256": "574eca5fc144953afbeda87ec38edafadc4f12bc1569dfe590c305f0d6ff2921",
+        "last_modified": "2026-12-21T14:11:51+00:00"
+      },
+      "k27": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k27/illustration.png",
+        "sha256": "bd1b68ce60d2a986fb1121a2aaadfc920bb2bcd8925bf4a455988af41ef33e57",
+        "last_modified": "2026-12-21T14:11:52+00:00"
+      },
+      "k28": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k28/illustration.png",
+        "sha256": "6e060ecdda7c6aae92aaf204e1efcc6d5e953ca44ef818e76b4c3a5faca9c25b",
+        "last_modified": "2026-12-21T14:11:53+00:00"
+      },
+      "k29": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k29/illustration.png",
+        "sha256": "12404b6a343db65e6f7427a0a31cae001cb62bdfa5d252afef6a492dcdf56820",
+        "last_modified": "2026-12-21T14:11:54+00:00"
+      },
+      "k30": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k30/illustration.png",
+        "sha256": "9719f78a6b8fe5bf4a363be4ca6e5bf02319d4755f134481db3932c677c9c4a0",
+        "last_modified": "2026-12-21T14:11:54+00:00"
+      },
+      "k31": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k31/illustration.png",
+        "sha256": "f23b3286352904acc22c73d702cc2dc913fd81f439c1caf2e24b79587af76891",
+        "last_modified": "2026-12-21T14:11:55+00:00"
+      },
+      "k32": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k32/illustration.png",
+        "sha256": "a6a0419f876c1cd12d2818a491d1e0aa6d49f8a9f78cd55f80e201242600e349",
+        "last_modified": "2026-12-21T14:11:56+00:00"
+      },
+      "k33": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k33/illustration.png",
+        "sha256": "ec412946189e9dbca680d33358fa3cbacd56f7a57f00683f4139d59171989197",
+        "last_modified": "2026-12-21T14:11:57+00:00"
+      },
+      "k34": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k34/illustration.png",
+        "sha256": "080537e301fb43d712ec4ed49fbc4f8fa1d6a59e4f621c825ebf24a36dde62b0",
+        "last_modified": "2026-12-21T14:11:57+00:00"
+      },
+      "k35": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k35/illustration.png",
+        "sha256": "a599fbf1ac218fbbeb0f9768e97936ff8b03a4aa4514526cdd8e6528d8694de8",
+        "last_modified": "2026-12-21T14:11:58+00:00"
+      },
+      "k36": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k36/illustration.png",
+        "sha256": "ed545586f245fe23d31a5aaf09d400ddfa7aef445873fdad35c1410c3c941215",
+        "last_modified": "2026-12-21T14:11:59+00:00"
+      },
+      "k37": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k37/illustration.png",
+        "sha256": "fb0867a3077de2bbe2c19d3f6a8433374e14e31500515e423ecceaf83e317059",
+        "last_modified": "2026-12-21T14:12:00+00:00"
+      },
+      "k38": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k38/illustration.png",
+        "sha256": "b336c314e6c29299a4702927afe240d969df1a0bb2f7816cf87b46cffd38a8cb",
+        "last_modified": "2026-12-21T14:12:01+00:00"
+      },
+      "k39": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k39/illustration.png",
+        "sha256": "5890985dabbf40528f736a21c1585fa901f2dacbf7d29b6f312ed6d8ee5b8bd6",
+        "last_modified": "2026-12-21T14:12:02+00:00"
+      },
+      "k40": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k40/illustration.png",
+        "sha256": "ed9bd46675a4c518a12848df4f7f48876b7c03fea74e624f9b74439bde5fdd36",
+        "last_modified": "2026-12-21T14:12:02+00:00"
+      },
+      "k41": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k41/illustration.png",
+        "sha256": "a6a0419f876c1cd12d2818a491d1e0aa6d49f8a9f78cd55f80e201242600e349",
+        "last_modified": "2026-12-21T14:12:03+00:00"
+      },
+      "k42": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k42/illustration.png",
+        "sha256": "c561f54dc34781c1b69868ae912027fe8f32c4e0b7d3744d67cd44808b471c92",
+        "last_modified": "2026-12-21T14:12:04+00:00"
+      },
+      "k43": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k43/illustration.png",
+        "sha256": "6e060ecdda7c6aae92aaf204e1efcc6d5e953ca44ef818e76b4c3a5faca9c25b",
+        "last_modified": "2026-12-21T14:12:05+00:00"
+      },
+      "k44": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k44/illustration.png",
+        "sha256": "9ffa9b06951ac128c456717af80cef4ca4b59503fc9a30ba291899cec2478bf6",
+        "last_modified": "2026-12-21T14:12:06+00:00"
+      },
+      "k45": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k45/illustration.png",
+        "sha256": "6e060ecdda7c6aae92aaf204e1efcc6d5e953ca44ef818e76b4c3a5faca9c25b",
+        "last_modified": "2026-12-21T14:12:06+00:00"
+      },
+      "k46": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k46/illustration.png",
+        "sha256": "45f386672499f16e857348ee3a70f3ae4b6ad4faf34e0e600bc925868187b421",
+        "last_modified": "2026-12-21T14:12:07+00:00"
+      },
+      "k47": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k47/illustration.png",
+        "sha256": "4cc4e612033572471986c9b05203741bd5aaadc247108eb91f24780cb204d002",
+        "last_modified": "2026-12-21T14:12:08+00:00"
+      },
+      "k48": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k48/illustration.png",
+        "sha256": "83a10c4dd71dfc0803908cb9ee2705ed1767a4d7d5e3cb2e9c40702d33ab7593",
+        "last_modified": "2026-12-21T14:12:09+00:00"
+      },
+      "k49": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k49/illustration.png",
+        "sha256": "e8043fd855d3e0c9517ecd80b03bf997528e8d7b9bfc1bf94358f35452307206",
+        "last_modified": "2026-12-21T14:12:09+00:00"
+      },
+      "k50": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k50/illustration.png",
+        "sha256": "e8043fd855d3e0c9517ecd80b03bf997528e8d7b9bfc1bf94358f35452307206",
+        "last_modified": "2026-12-21T14:12:10+00:00"
+      }
+    },
+    "g3": {
+      "k51": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k51/illustration.png",
+        "sha256": "fb0867a3077de2bbe2c19d3f6a8433374e14e31500515e423ecceaf83e317059",
+        "last_modified": "2026-12-21T14:11:15+00:00"
+      },
+      "k52": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k52/illustration.png",
+        "sha256": "64c49c26690560f6ba07bb63f926fd9f92f9d60edb1b1b2e46507775057856ee",
+        "last_modified": "2026-12-21T14:11:16+00:00"
+      },
+      "k53": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k53/illustration.png",
+        "sha256": "f9cc446acad30d9f46a90635f810409121db1365a0738d495ac18ca1fd56c44e",
+        "last_modified": "2026-12-21T14:11:17+00:00"
+      },
+      "k54": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k54/illustration.png",
+        "sha256": "dd367a675629e7fe6c3cd932705698a60a2d80bcaa9eee4c24be69c7ed3635a4",
+        "last_modified": "2026-12-21T14:11:17+00:00"
+      },
+      "k55": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k55/illustration.png",
+        "sha256": "dd5af88fa2568ef3e43eacd053b57285ab7aee9fe1350ca7e1e2ac189a690c15",
+        "last_modified": "2026-12-21T14:11:18+00:00"
+      },
+      "k56": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k56/illustration.png",
+        "sha256": "d01d91b669d86687bec78f358df4ad79995830ca6e914cd5c7ce9a12df984af0",
+        "last_modified": "2026-12-21T14:11:19+00:00"
+      },
+      "k57": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k57/illustration.png",
+        "sha256": "627bc347cf268b6b49d3c76f6286692806cc46d75db5cca7bca87db277320613",
+        "last_modified": "2026-12-21T14:11:20+00:00"
+      },
+      "k58": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k58/illustration.png",
+        "sha256": "8eb54dea75f2b8ab8b2151480e15d0c723bbd0ada202a5944543bb2d62d4252d",
+        "last_modified": "2026-12-21T14:11:21+00:00"
+      },
+      "k59": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k59/illustration.png",
+        "sha256": "c561f54dc34781c1b69868ae912027fe8f32c4e0b7d3744d67cd44808b471c92",
+        "last_modified": "2026-12-21T14:11:22+00:00"
+      },
+      "k60": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k60/illustration.png",
+        "sha256": "f7813b317f8f40bd32957ad83a6dc9378cab4b6dd7b1c577ee35bdaf2655292c",
+        "last_modified": "2026-12-21T14:11:23+00:00"
+      },
+      "k61": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k61/illustration.png",
+        "sha256": "b1681624da880ea1ac2062176467f78b94048e461368f8d1dcfb3daf50108f9e",
+        "last_modified": "2026-12-21T14:11:23+00:00"
+      },
+      "k62": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k62/illustration.png",
+        "sha256": "7595a83312324599e6128263619950e0db506f2b95d30f9f6e0abbea6664a45f",
+        "last_modified": "2026-12-21T14:11:24+00:00"
+      },
+      "k63": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k63/illustration.png",
+        "sha256": "c654da19ea4087441fc8e32b6bdfd8a33ffdde83597d5119d15d35c48b591882",
+        "last_modified": "2026-12-21T14:11:25+00:00"
+      },
+      "k64": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k64/illustration.png",
+        "sha256": "553043afb4dc249f3eb9af367d3174fd4ba6c1d09bf6b7974b7fc28aac7b221e",
+        "last_modified": "2026-12-21T14:11:26+00:00"
+      },
+      "k65": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k65/illustration.png",
+        "sha256": "625ae81968b11f49aa6a8e0327c052a1cd04a0ae65d11c95d3f829102db050d7",
+        "last_modified": "2026-12-21T14:11:27+00:00"
+      },
+      "k66": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k66/illustration.png",
+        "sha256": "9ffa9b06951ac128c456717af80cef4ca4b59503fc9a30ba291899cec2478bf6",
+        "last_modified": "2026-12-21T14:11:28+00:00"
+      },
+      "k67": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k67/illustration.png",
+        "sha256": "080537e301fb43d712ec4ed49fbc4f8fa1d6a59e4f621c825ebf24a36dde62b0",
+        "last_modified": "2026-12-21T14:11:28+00:00"
+      },
+      "k68": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k68/illustration.png",
+        "sha256": "af52931b8199e5d161e6c4d5505d5d79705f296f993aba2f1221d761f215a62e",
+        "last_modified": "2026-12-21T14:11:29+00:00"
+      },
+      "k69": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k69/illustration.png",
+        "sha256": "9e733630f3ffa14c842900fc24fdc420f2a489d731c4598e32194f16f7e6dc0b",
+        "last_modified": "2026-12-21T14:11:30+00:00"
+      },
+      "k70": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k70/illustration.png",
+        "sha256": "b04a08f0b0744ae02f70fc4a0a4dbb5ebf466802ea99b8eee44f40bbecb5b586",
+        "last_modified": "2026-12-21T14:11:31+00:00"
+      },
+      "k71": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k71/illustration.png",
+        "sha256": "12cd9af3e65012c82a90de0368f2255f606c44d6d518899cec137aa91bb92068",
+        "last_modified": "2026-12-21T14:11:32+00:00"
+      },
+      "k72": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k72/illustration.png",
+        "sha256": "12cd9af3e65012c82a90de0368f2255f606c44d6d518899cec137aa91bb92068",
+        "last_modified": "2026-12-21T14:11:33+00:00"
+      },
+      "k73": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k73/illustration.png",
+        "sha256": "6e060ecdda7c6aae92aaf204e1efcc6d5e953ca44ef818e76b4c3a5faca9c25b",
+        "last_modified": "2026-12-21T14:11:33+00:00"
+      },
+      "k74": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k74/illustration.png",
+        "sha256": "85087ba8ea3f00c918d51ba7c1138bfdc5b08ff6ad593e9630961cb182408808",
+        "last_modified": "2026-12-21T14:11:34+00:00"
+      },
+      "k75": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k75/illustration.png",
+        "sha256": "05dbac74428d69a9b3a68f4a332cefc43b187ca664089d828c7dca1c63546284",
+        "last_modified": "2026-12-21T14:11:35+00:00"
+      }
+    },
+    "g4": {},
+    "g4-retry1": {
+      "k100": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k100/illustration.png",
+        "sha256": "2f03ecac514a8906cabbac7e6ab3087d0fad76141d770d096bad650ff3e55479",
+        "last_modified": "2026-12-21T14:18:11+00:00"
+      },
+      "k76": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k76/illustration.png",
+        "sha256": "bf031723964e1f704262c1d68936e70f4e16b3c5c4e74aed1dbd4e92ffced72c",
+        "last_modified": "2026-12-21T14:17:52+00:00"
+      },
+      "k77": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k77/illustration.png",
+        "sha256": "82fda4384fe7ef5bac7fbb80368afe40379b05a65ff0c32c59ab4236105c6b2e",
+        "last_modified": "2026-12-21T14:17:53+00:00"
+      },
+      "k78": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k78/illustration.png",
+        "sha256": "07e74ec748202dc3399e5bab996c12652a8c8297d514041f3bfc9bbee8dcecb1",
+        "last_modified": "2026-12-21T14:17:54+00:00"
+      },
+      "k79": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k79/illustration.png",
+        "sha256": "e2f0d4c6453ad2bdc485275adb9b052cd99c6691060de2738471a84db4ed43c8",
+        "last_modified": "2026-12-21T14:17:54+00:00"
+      },
+      "k80": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k80/illustration.png",
+        "sha256": "3d5cdbbe5d210b98b060f4a8c3c4a5bcd84efea5c2799ea6e45e9c4340e69ffa",
+        "last_modified": "2026-12-21T14:17:55+00:00"
+      },
+      "k81": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k81/illustration.png",
+        "sha256": "12f07056d24a86715bb4fa7756c42e63223724c4ff30f25cd7eaf30b5532676e",
+        "last_modified": "2026-12-21T14:17:56+00:00"
+      },
+      "k82": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k82/illustration.png",
+        "sha256": "627bc347cf268b6b49d3c76f6286692806cc46d75db5cca7bca87db277320613",
+        "last_modified": "2026-12-21T14:17:57+00:00"
+      },
+      "k83": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k83/illustration.png",
+        "sha256": "830f483db1e2bcc78ca67a473331adb5306781fee8f0ace13f650f6d474277e4",
+        "last_modified": "2026-12-21T14:17:58+00:00"
+      },
+      "k84": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k84/illustration.png",
+        "sha256": "f23b3286352904acc22c73d702cc2dc913fd81f439c1caf2e24b79587af76891",
+        "last_modified": "2026-12-21T14:17:58+00:00"
+      },
+      "k85": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k85/illustration.png",
+        "sha256": "582b5f741d0473472eca3a141b53390f68e2da774bf81f49342a491b9dfd78e2",
+        "last_modified": "2026-12-21T14:17:59+00:00"
+      },
+      "k86": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k86/illustration.png",
+        "sha256": "b04a08f0b0744ae02f70fc4a0a4dbb5ebf466802ea99b8eee44f40bbecb5b586",
+        "last_modified": "2026-12-21T14:18:00+00:00"
+      },
+      "k87": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k87/illustration.png",
+        "sha256": "ec412946189e9dbca680d33358fa3cbacd56f7a57f00683f4139d59171989197",
+        "last_modified": "2026-12-21T14:18:01+00:00"
+      },
+      "k88": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k88/illustration.png",
+        "sha256": "b1681624da880ea1ac2062176467f78b94048e461368f8d1dcfb3daf50108f9e",
+        "last_modified": "2026-12-21T14:18:02+00:00"
+      },
+      "k89": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k89/illustration.png",
+        "sha256": "4b1445e85bff5a572d45113f87d9ce91c8cdaf17f53ae261984c1706a37948d2",
+        "last_modified": "2026-12-21T14:18:02+00:00"
+      },
+      "k90": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k90/illustration.png",
+        "sha256": "f49f610938ac777d675e44c84bd939ba17afd6994e1eb860bbb235b1a4c3a747",
+        "last_modified": "2026-12-21T14:18:03+00:00"
+      },
+      "k91": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k91/illustration.png",
+        "sha256": "080537e301fb43d712ec4ed49fbc4f8fa1d6a59e4f621c825ebf24a36dde62b0",
+        "last_modified": "2026-12-21T14:18:04+00:00"
+      },
+      "k92": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k92/illustration.png",
+        "sha256": "b04a08f0b0744ae02f70fc4a0a4dbb5ebf466802ea99b8eee44f40bbecb5b586",
+        "last_modified": "2026-12-21T14:18:05+00:00"
+      },
+      "k93": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k93/illustration.png",
+        "sha256": "bdac07d9a71b72feaaf5f72cd15d48916a83f5722c2f0e384f12f58ba9f18906",
+        "last_modified": "2026-12-21T14:18:06+00:00"
+      },
+      "k94": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k94/illustration.png",
+        "sha256": "080537e301fb43d712ec4ed49fbc4f8fa1d6a59e4f621c825ebf24a36dde62b0",
+        "last_modified": "2026-12-21T14:18:06+00:00"
+      },
+      "k95": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k95/illustration.png",
+        "sha256": "2128ff2bcdc159e66e49f77864f4c6117413d2460cc2f7ed54b56391f19ae013",
+        "last_modified": "2026-12-21T14:18:07+00:00"
+      },
+      "k96": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k96/illustration.png",
+        "sha256": "c8323d62e7a7b28339a4fc63098f3d57f9a5b90ce63469a584aea61abf11e715",
+        "last_modified": "2026-12-21T14:18:08+00:00"
+      },
+      "k97": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k97/illustration.png",
+        "sha256": "fb0867a3077de2bbe2c19d3f6a8433374e14e31500515e423ecceaf83e317059",
+        "last_modified": "2026-12-21T14:18:09+00:00"
+      },
+      "k98": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k98/illustration.png",
+        "sha256": "5890985dabbf40528f736a21c1585fa901f2dacbf7d29b6f312ed6d8ee5b8bd6",
+        "last_modified": "2026-12-21T14:18:10+00:00"
+      },
+      "k99": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k99/illustration.png",
+        "sha256": "09cdcfab10bed27bbf0e06b41e8271aa67f95101f83ef5a82ff6a58449fb6e34",
+        "last_modified": "2026-12-21T14:18:11+00:00"
+      }
+    },
+    "g5": {
+      "k101": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k101/illustration.png",
+        "sha256": "653d919af61caef4acd48087959d1b482533f6f2026e0122e12725ea18312c1e",
+        "last_modified": "2026-12-21T14:18:24+00:00"
+      },
+      "k102": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k102/illustration.png",
+        "sha256": "5c0524ad9e666e71506d84dbcc1046cbf19cc77d420131c923b0df5b1c14508b",
+        "last_modified": "2026-12-21T14:18:25+00:00"
+      },
+      "k103": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k103/illustration.png",
+        "sha256": "c8323d62e7a7b28339a4fc63098f3d57f9a5b90ce63469a584aea61abf11e715",
+        "last_modified": "2026-12-21T14:18:25+00:00"
+      },
+      "k104": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k104/illustration.png",
+        "sha256": "bd9dbb1f69fd97f113bbf5b3bfff6f1e787c6cf9943597356283deb06e2bfb54",
+        "last_modified": "2026-12-21T14:18:26+00:00"
+      },
+      "k105": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k105/illustration.png",
+        "sha256": "db03f14014364299ad8152824c3b160eb2085eff9433bcb31fcd063245d72c4e",
+        "last_modified": "2026-12-21T14:18:27+00:00"
+      },
+      "k106": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k106/illustration.png",
+        "sha256": "12404b6a343db65e6f7427a0a31cae001cb62bdfa5d252afef6a492dcdf56820",
+        "last_modified": "2026-12-21T14:18:28+00:00"
+      },
+      "k107": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k107/illustration.png",
+        "sha256": "9719f78a6b8fe5bf4a363be4ca6e5bf02319d4755f134481db3932c677c9c4a0",
+        "last_modified": "2026-12-21T14:18:29+00:00"
+      },
+      "k108": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k108/illustration.png",
+        "sha256": "058089f6b1a3f0be4843be38bf9c5b9c1fc6ca2b6321f10dd4e94d7892e18061",
+        "last_modified": "2026-12-21T14:18:29+00:00"
+      },
+      "k109": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k109/illustration.png",
+        "sha256": "6ddde347fefd492b268005ed6eeba316c5a4cb5fa09ce14ee899a3cd49d18322",
+        "last_modified": "2026-12-21T14:18:30+00:00"
+      },
+      "k110": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k110/illustration.png",
+        "sha256": "830f483db1e2bcc78ca67a473331adb5306781fee8f0ace13f650f6d474277e4",
+        "last_modified": "2026-12-21T14:18:31+00:00"
+      },
+      "k111": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k111/illustration.png",
+        "sha256": "5c0524ad9e666e71506d84dbcc1046cbf19cc77d420131c923b0df5b1c14508b",
+        "last_modified": "2026-12-21T14:18:32+00:00"
+      },
+      "k112": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k112/illustration.png",
+        "sha256": "b04a08f0b0744ae02f70fc4a0a4dbb5ebf466802ea99b8eee44f40bbecb5b586",
+        "last_modified": "2026-12-21T14:18:32+00:00"
+      },
+      "k113": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k113/illustration.png",
+        "sha256": "bd9dbb1f69fd97f113bbf5b3bfff6f1e787c6cf9943597356283deb06e2bfb54",
+        "last_modified": "2026-12-21T14:18:33+00:00"
+      },
+      "k114": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k114/illustration.png",
+        "sha256": "6e7376729f5436de2d93ed238e1e7a9141d9182721a5f22954732696880c76f2",
+        "last_modified": "2026-12-21T14:18:34+00:00"
+      },
+      "k115": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k115/illustration.png",
+        "sha256": "1d8e6f90667eb1bf8f9c201b80306902c6a70890e0a06d115f32fcdad5b0d8fa",
+        "last_modified": "2026-12-21T14:18:35+00:00"
+      },
+      "k116": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k116/illustration.png",
+        "sha256": "dd367a675629e7fe6c3cd932705698a60a2d80bcaa9eee4c24be69c7ed3635a4",
+        "last_modified": "2026-12-21T14:18:36+00:00"
+      },
+      "k117": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k117/illustration.png",
+        "sha256": "cbf35391255fd7d19afa5f489d2641a9432bcab0dd47cb9fe1544a6db2dec5d0",
+        "last_modified": "2026-12-21T14:18:36+00:00"
+      },
+      "k118": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k118/illustration.png",
+        "sha256": "12cd9af3e65012c82a90de0368f2255f606c44d6d518899cec137aa91bb92068",
+        "last_modified": "2026-12-21T14:18:37+00:00"
+      },
+      "k119": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k119/illustration.png",
+        "sha256": "627bc347cf268b6b49d3c76f6286692806cc46d75db5cca7bca87db277320613",
+        "last_modified": "2026-12-21T14:18:38+00:00"
+      },
+      "k120": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k120/illustration.png",
+        "sha256": "45f386672499f16e857348ee3a70f3ae4b6ad4faf34e0e600bc925868187b421",
+        "last_modified": "2026-12-21T14:18:39+00:00"
+      },
+      "k121": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k121/illustration.png",
+        "sha256": "6c818486b02d4dfb634b484360747579b11da560368494c10c78d63fc5dc2b0e",
+        "last_modified": "2026-12-21T14:18:40+00:00"
+      },
+      "k122": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k122/illustration.png",
+        "sha256": "1d8e6f90667eb1bf8f9c201b80306902c6a70890e0a06d115f32fcdad5b0d8fa",
+        "last_modified": "2026-12-21T14:18:40+00:00"
+      },
+      "k123": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k123/illustration.png",
+        "sha256": "dd124ecb9e13f1252115558cf31c3363489f826aa731435c1837672425bf9a26",
+        "last_modified": "2026-12-21T14:18:41+00:00"
+      },
+      "k124": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k124/illustration.png",
+        "sha256": "bb34980cc36b5243d8e0c76ff7e5ed3d0253b2aab72b7bc2155b19fa574a360e",
+        "last_modified": "2026-12-21T14:18:42+00:00"
+      },
+      "k125": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k125/illustration.png",
+        "sha256": "226be95a537c9919f62330cceb6d5fc9bc22ac9beca0d2364ec01ebe55cf98fb",
+        "last_modified": "2026-12-21T14:18:43+00:00"
+      }
+    },
+    "g6": {
+      "k126": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k126/illustration.png",
+        "sha256": "3d5cdbbe5d210b98b060f4a8c3c4a5bcd84efea5c2799ea6e45e9c4340e69ffa",
+        "last_modified": "2026-12-21T14:19:06+00:00"
+      },
+      "k127": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k127/illustration.png",
+        "sha256": "c55843f7a4946ba7345f133dd6084589c0f8cff389c50d5cc8a417d9a45e8976",
+        "last_modified": "2026-12-21T14:19:07+00:00"
+      },
+      "k128": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k128/illustration.png",
+        "sha256": "c55843f7a4946ba7345f133dd6084589c0f8cff389c50d5cc8a417d9a45e8976",
+        "last_modified": "2026-12-21T14:19:07+00:00"
+      },
+      "k129": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k129/illustration.png",
+        "sha256": "c8323d62e7a7b28339a4fc63098f3d57f9a5b90ce63469a584aea61abf11e715",
+        "last_modified": "2026-12-21T14:19:08+00:00"
+      },
+      "k130": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k130/illustration.png",
+        "sha256": "6e060ecdda7c6aae92aaf204e1efcc6d5e953ca44ef818e76b4c3a5faca9c25b",
+        "last_modified": "2026-12-21T14:19:09+00:00"
+      },
+      "k131": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k131/illustration.png",
+        "sha256": "5c0524ad9e666e71506d84dbcc1046cbf19cc77d420131c923b0df5b1c14508b",
+        "last_modified": "2026-12-21T14:19:10+00:00"
+      },
+      "k132": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k132/illustration.png",
+        "sha256": "2541b27932906703c286905d939e6cdfb65938fa9a92d6b664b891e2c5939d71",
+        "last_modified": "2026-12-21T14:19:10+00:00"
+      },
+      "k133": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k133/illustration.png",
+        "sha256": "f49f610938ac777d675e44c84bd939ba17afd6994e1eb860bbb235b1a4c3a747",
+        "last_modified": "2026-12-21T14:19:11+00:00"
+      },
+      "k134": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k134/illustration.png",
+        "sha256": "09cdcfab10bed27bbf0e06b41e8271aa67f95101f83ef5a82ff6a58449fb6e34",
+        "last_modified": "2026-12-21T14:19:12+00:00"
+      },
+      "k135": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k135/illustration.png",
+        "sha256": "a9b6e66b95a8ef257295c8dd57baccc9552a8aa3d2fafc6ac387e6da3bb4f8d6",
+        "last_modified": "2026-12-21T14:19:13+00:00"
+      },
+      "k136": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k136/illustration.png",
+        "sha256": "64c49c26690560f6ba07bb63f926fd9f92f9d60edb1b1b2e46507775057856ee",
+        "last_modified": "2026-12-21T14:19:14+00:00"
+      },
+      "k137": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k137/illustration.png",
+        "sha256": "6e060ecdda7c6aae92aaf204e1efcc6d5e953ca44ef818e76b4c3a5faca9c25b",
+        "last_modified": "2026-12-21T14:19:14+00:00"
+      },
+      "k138": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k138/illustration.png",
+        "sha256": "8eb54dea75f2b8ab8b2151480e15d0c723bbd0ada202a5944543bb2d62d4252d",
+        "last_modified": "2026-12-21T14:19:15+00:00"
+      },
+      "k139": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k139/illustration.png",
+        "sha256": "226be95a537c9919f62330cceb6d5fc9bc22ac9beca0d2364ec01ebe55cf98fb",
+        "last_modified": "2026-12-21T14:19:16+00:00"
+      },
+      "k140": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k140/illustration.png",
+        "sha256": "85087ba8ea3f00c918d51ba7c1138bfdc5b08ff6ad593e9630961cb182408808",
+        "last_modified": "2026-12-21T14:19:17+00:00"
+      },
+      "k141": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k141/illustration.png",
+        "sha256": "9ffa9b06951ac128c456717af80cef4ca4b59503fc9a30ba291899cec2478bf6",
+        "last_modified": "2026-12-21T14:19:18+00:00"
+      },
+      "k142": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k142/illustration.png",
+        "sha256": "6c818486b02d4dfb634b484360747579b11da560368494c10c78d63fc5dc2b0e",
+        "last_modified": "2026-12-21T14:19:18+00:00"
+      },
+      "k143": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k143/illustration.png",
+        "sha256": "1d8e6f90667eb1bf8f9c201b80306902c6a70890e0a06d115f32fcdad5b0d8fa",
+        "last_modified": "2026-12-21T14:19:19+00:00"
+      },
+      "k144": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k144/illustration.png",
+        "sha256": "f5549693037da69f4057eb4c9fbb29949f239c28370e0d066fade372326d95c5",
+        "last_modified": "2026-12-21T14:19:20+00:00"
+      },
+      "k145": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k145/illustration.png",
+        "sha256": "dd124ecb9e13f1252115558cf31c3363489f826aa731435c1837672425bf9a26",
+        "last_modified": "2026-12-21T14:19:21+00:00"
+      },
+      "k146": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k146/illustration.png",
+        "sha256": "f49f610938ac777d675e44c84bd939ba17afd6994e1eb860bbb235b1a4c3a747",
+        "last_modified": "2026-12-21T14:19:21+00:00"
+      },
+      "k147": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k147/illustration.png",
+        "sha256": "f5549693037da69f4057eb4c9fbb29949f239c28370e0d066fade372326d95c5",
+        "last_modified": "2026-12-21T14:19:22+00:00"
+      },
+      "k148": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k148/illustration.png",
+        "sha256": "8188c1056664f201a5590fc78be75d65d5375e76e42ba458f22a06c1214c4754",
+        "last_modified": "2026-12-21T14:19:23+00:00"
+      },
+      "k149": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k149/illustration.png",
+        "sha256": "20656cfd7c48b6cf99480518f510e87bf66387cbd1128cba2d79aec67bbb061c",
+        "last_modified": "2026-12-21T14:19:24+00:00"
+      },
+      "k150": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k150/illustration.png",
+        "sha256": "653d919af61caef4acd48087959d1b482533f6f2026e0122e12725ea18312c1e",
+        "last_modified": "2026-12-21T14:19:25+00:00"
+      }
+    },
+    "g1-resume": {
+      "k06": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k06/illustration.png",
+        "sha256": "fa2f7cb99056e6a7da7a720898678be61bbeb56a68490452b161585740f2516b",
+        "last_modified": "2026-12-21T14:19:22+00:00"
+      },
+      "k07": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k07/illustration.png",
+        "sha256": "9729a908ff1314f5f0208b6416a31e6226f2e247c4200a46f19888c5c4846e2a",
+        "last_modified": "2026-12-21T14:19:23+00:00"
+      },
+      "k08": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k08/illustration.png",
+        "sha256": "5f2c03b6448e80a7100e42abe96c8e88cedd67776f6cb9edb03ee136dbbda883",
+        "last_modified": "2026-12-21T14:19:24+00:00"
+      },
+      "k09": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k09/illustration.png",
+        "sha256": "ed9bd46675a4c518a12848df4f7f48876b7c03fea74e624f9b74439bde5fdd36",
+        "last_modified": "2026-12-21T14:19:25+00:00"
+      },
+      "k10": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k10/illustration.png",
+        "sha256": "c3003b15f532546d01d8d68b8f01b5721b7b9109872055e426e4fff9beae1fd0",
+        "last_modified": "2026-12-21T14:19:26+00:00"
+      },
+      "k11": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k11/illustration.png",
+        "sha256": "f0e1298d5a96560f48fbe44a8ceb7f31c9681e2d8d789fb33c9cb007e96633e1",
+        "last_modified": "2026-12-21T14:19:26+00:00"
+      },
+      "k12": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k12/illustration.png",
+        "sha256": "9e034e9f99ad6e3dbf04b03c3518a2abed5b7761320178015cf2e7f977451434",
+        "last_modified": "2026-12-21T14:19:27+00:00"
+      },
+      "k13": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k13/illustration.png",
+        "sha256": "1e9f6e080eb9f903c745767d08fdf6740137bf073d498cf8044d4d9d676f1578",
+        "last_modified": "2026-12-21T14:19:28+00:00"
+      },
+      "k14": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k14/illustration.png",
+        "sha256": "2cbfa2913b83072b61b2a204e33937108a83039636b66eb558cab8858182ae1a",
+        "last_modified": "2026-12-21T14:19:29+00:00"
+      },
+      "k15": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k15/illustration.png",
+        "sha256": "802e2829e9a6f536261a645fcf0baf7ded27e864e169b49c9aba6cb87d11127c",
+        "last_modified": "2026-12-21T14:19:30+00:00"
+      },
+      "k16": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k16/illustration.png",
+        "sha256": "2541b27932906703c286905d939e6cdfb65938fa9a92d6b664b891e2c5939d71",
+        "last_modified": "2026-12-21T14:19:30+00:00"
+      },
+      "k17": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k17/illustration.png",
+        "sha256": "64b1170fd2411ad24e51f01918ac09fbedfe13a4be98686169d07d3939c2b859",
+        "last_modified": "2026-12-21T14:19:31+00:00"
+      },
+      "k18": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k18/illustration.png",
+        "sha256": "e35acc4d37039f3474159e57f70b2dd447aba6ed0d5efd3d824b498ac210bb92",
+        "last_modified": "2026-12-21T14:19:32+00:00"
+      },
+      "k19": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k19/illustration.png",
+        "sha256": "8927a37c07ad4745172ae5c9f72649c75f6d7f70515f6c0a87f7c92f0f078533",
+        "last_modified": "2026-12-21T14:19:33+00:00"
+      },
+      "k20": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k20/illustration.png",
+        "sha256": "367ca8fab8f83505f4e6a86528024fb848379c23a969a3a759ad6c89c3739500",
+        "last_modified": "2026-12-21T14:19:34+00:00"
+      },
+      "k21": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k21/illustration.png",
+        "sha256": "b6bc44eae3c0d153afd3a7aaa5b405e7f2f6808345a91e96edd6ca8a9fd22005",
+        "last_modified": "2026-12-21T14:19:34+00:00"
+      },
+      "k22": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k22/illustration.png",
+        "sha256": "7782a1889a942ac513c60db641eda008c9e24e79213d355ae61d271eb984895c",
+        "last_modified": "2026-12-21T14:19:35+00:00"
+      },
+      "k23": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k23/illustration.png",
+        "sha256": "a24473756349e2187237a0dcbd9e1451387119378cf055b424700e471f88ed64",
+        "last_modified": "2026-12-21T14:19:36+00:00"
+      },
+      "k24": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k24/illustration.png",
+        "sha256": "8a4130f5b4f96780c2cf70e7e75817497479bd9a202db00ea776b7f9a2166b41",
+        "last_modified": "2026-12-21T14:19:37+00:00"
+      },
+      "k25": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k25/illustration.png",
+        "sha256": "3d5cdbbe5d210b98b060f4a8c3c4a5bcd84efea5c2799ea6e45e9c4340e69ffa",
+        "last_modified": "2026-12-21T14:19:38+00:00"
+      }
+    },
+    "g7": {
+      "k151": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k151/illustration.png",
+        "sha256": "eac404bda726a2c23fff6a3db0755b8a83d0539cb2393170abf20895853aaa13",
+        "last_modified": "2026-12-21T14:25:11+00:00"
+      },
+      "k152": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k152/illustration.png",
+        "sha256": "9719f78a6b8fe5bf4a363be4ca6e5bf02319d4755f134481db3932c677c9c4a0",
+        "last_modified": "2026-12-21T14:25:11+00:00"
+      },
+      "k153": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k153/illustration.png",
+        "sha256": "12cd9af3e65012c82a90de0368f2255f606c44d6d518899cec137aa91bb92068",
+        "last_modified": "2026-12-21T14:25:12+00:00"
+      },
+      "k154": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k154/illustration.png",
+        "sha256": "db03f14014364299ad8152824c3b160eb2085eff9433bcb31fcd063245d72c4e",
+        "last_modified": "2026-12-21T14:25:13+00:00"
+      },
+      "k155": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k155/illustration.png",
+        "sha256": "c55843f7a4946ba7345f133dd6084589c0f8cff389c50d5cc8a417d9a45e8976",
+        "last_modified": "2026-12-21T14:25:14+00:00"
+      },
+      "k156": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k156/illustration.png",
+        "sha256": "582b5f741d0473472eca3a141b53390f68e2da774bf81f49342a491b9dfd78e2",
+        "last_modified": "2026-12-21T14:25:14+00:00"
+      },
+      "k157": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k157/illustration.png",
+        "sha256": "c654da19ea4087441fc8e32b6bdfd8a33ffdde83597d5119d15d35c48b591882",
+        "last_modified": "2026-12-21T14:25:15+00:00"
+      },
+      "k158": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k158/illustration.png",
+        "sha256": "627bc347cf268b6b49d3c76f6286692806cc46d75db5cca7bca87db277320613",
+        "last_modified": "2026-12-21T14:25:16+00:00"
+      },
+      "k159": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k159/illustration.png",
+        "sha256": "582b5f741d0473472eca3a141b53390f68e2da774bf81f49342a491b9dfd78e2",
+        "last_modified": "2026-12-21T14:25:17+00:00"
+      },
+      "k160": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k160/illustration.png",
+        "sha256": "b04a08f0b0744ae02f70fc4a0a4dbb5ebf466802ea99b8eee44f40bbecb5b586",
+        "last_modified": "2026-12-21T14:25:18+00:00"
+      },
+      "k161": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k161/illustration.png",
+        "sha256": "c55843f7a4946ba7345f133dd6084589c0f8cff389c50d5cc8a417d9a45e8976",
+        "last_modified": "2026-12-21T14:25:19+00:00"
+      },
+      "k162": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k162/illustration.png",
+        "sha256": "130d204392b62266ce4d36543a9df07893b31b9966e61028d4e62dd382eb8c1a",
+        "last_modified": "2026-12-21T14:25:19+00:00"
+      },
+      "k163": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k163/illustration.png",
+        "sha256": "058089f6b1a3f0be4843be38bf9c5b9c1fc6ca2b6321f10dd4e94d7892e18061",
+        "last_modified": "2026-12-21T14:25:20+00:00"
+      },
+      "k164": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k164/illustration.png",
+        "sha256": "625ae81968b11f49aa6a8e0327c052a1cd04a0ae65d11c95d3f829102db050d7",
+        "last_modified": "2026-12-21T14:25:21+00:00"
+      },
+      "k165": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k165/illustration.png",
+        "sha256": "d31e18c1ce761dcd1a310d5fb3e62966dc1aa7cc8f6a67eef9c2884843b13fe0",
+        "last_modified": "2026-12-21T14:25:22+00:00"
+      },
+      "k166": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k166/illustration.png",
+        "sha256": "553043afb4dc249f3eb9af367d3174fd4ba6c1d09bf6b7974b7fc28aac7b221e",
+        "last_modified": "2026-12-21T14:25:23+00:00"
+      },
+      "k167": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k167/illustration.png",
+        "sha256": "ed545586f245fe23d31a5aaf09d400ddfa7aef445873fdad35c1410c3c941215",
+        "last_modified": "2026-12-21T14:25:23+00:00"
+      },
+      "k168": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k168/illustration.png",
+        "sha256": "45f386672499f16e857348ee3a70f3ae4b6ad4faf34e0e600bc925868187b421",
+        "last_modified": "2026-12-21T14:25:24+00:00"
+      },
+      "k169": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k169/illustration.png",
+        "sha256": "ec412946189e9dbca680d33358fa3cbacd56f7a57f00683f4139d59171989197",
+        "last_modified": "2026-12-21T14:25:25+00:00"
+      },
+      "k170": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k170/illustration.png",
+        "sha256": "625ae81968b11f49aa6a8e0327c052a1cd04a0ae65d11c95d3f829102db050d7",
+        "last_modified": "2026-12-21T14:25:26+00:00"
+      },
+      "k171": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k171/illustration.png",
+        "sha256": "a6a0419f876c1cd12d2818a491d1e0aa6d49f8a9f78cd55f80e201242600e349",
+        "last_modified": "2026-12-21T14:25:26+00:00"
+      },
+      "k172": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k172/illustration.png",
+        "sha256": "2541b27932906703c286905d939e6cdfb65938fa9a92d6b664b891e2c5939d71",
+        "last_modified": "2026-12-21T14:25:27+00:00"
+      },
+      "k173": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k173/illustration.png",
+        "sha256": "5c0524ad9e666e71506d84dbcc1046cbf19cc77d420131c923b0df5b1c14508b",
+        "last_modified": "2026-12-21T14:25:28+00:00"
+      },
+      "k174": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k174/illustration.png",
+        "sha256": "07e74ec748202dc3399e5bab996c12652a8c8297d514041f3bfc9bbee8dcecb1",
+        "last_modified": "2026-12-21T14:25:29+00:00"
+      },
+      "k175": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k175/illustration.png",
+        "sha256": "b04a08f0b0744ae02f70fc4a0a4dbb5ebf466802ea99b8eee44f40bbecb5b586",
+        "last_modified": "2026-12-21T14:25:30+00:00"
+      }
+    },
+    "g8": {
+      "k176": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k176/illustration.png",
+        "sha256": "64c49c26690560f6ba07bb63f926fd9f92f9d60edb1b1b2e46507775057856ee",
+        "last_modified": "2026-12-21T14:25:32+00:00"
+      },
+      "k177": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k177/illustration.png",
+        "sha256": "226be95a537c9919f62330cceb6d5fc9bc22ac9beca0d2364ec01ebe55cf98fb",
+        "last_modified": "2026-12-21T14:25:32+00:00"
+      },
+      "k178": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k178/illustration.png",
+        "sha256": "ed9bd46675a4c518a12848df4f7f48876b7c03fea74e624f9b74439bde5fdd36",
+        "last_modified": "2026-12-21T14:25:33+00:00"
+      },
+      "k179": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k179/illustration.png",
+        "sha256": "85087ba8ea3f00c918d51ba7c1138bfdc5b08ff6ad593e9630961cb182408808",
+        "last_modified": "2026-12-21T14:25:34+00:00"
+      },
+      "k180": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k180/illustration.png",
+        "sha256": "db03f14014364299ad8152824c3b160eb2085eff9433bcb31fcd063245d72c4e",
+        "last_modified": "2026-12-21T14:25:35+00:00"
+      },
+      "k181": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k181/illustration.png",
+        "sha256": "12f07056d24a86715bb4fa7756c42e63223724c4ff30f25cd7eaf30b5532676e",
+        "last_modified": "2026-12-21T14:25:35+00:00"
+      },
+      "k182": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k182/illustration.png",
+        "sha256": "b336c314e6c29299a4702927afe240d969df1a0bb2f7816cf87b46cffd38a8cb",
+        "last_modified": "2026-12-21T14:25:36+00:00"
+      },
+      "k183": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k183/illustration.png",
+        "sha256": "b336c314e6c29299a4702927afe240d969df1a0bb2f7816cf87b46cffd38a8cb",
+        "last_modified": "2026-12-21T14:25:37+00:00"
+      },
+      "k184": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k184/illustration.png",
+        "sha256": "9719f78a6b8fe5bf4a363be4ca6e5bf02319d4755f134481db3932c677c9c4a0",
+        "last_modified": "2026-12-21T14:25:38+00:00"
+      },
+      "k185": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k185/illustration.png",
+        "sha256": "7e7b35818122863b6922bec01b544da3542cccfb35da10abcc76e6611e8c617c",
+        "last_modified": "2026-12-21T14:25:39+00:00"
+      },
+      "k186": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k186/illustration.png",
+        "sha256": "bd1b68ce60d2a986fb1121a2aaadfc920bb2bcd8925bf4a455988af41ef33e57",
+        "last_modified": "2026-12-21T14:25:39+00:00"
+      },
+      "k187": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k187/illustration.png",
+        "sha256": "830f483db1e2bcc78ca67a473331adb5306781fee8f0ace13f650f6d474277e4",
+        "last_modified": "2026-12-21T14:25:40+00:00"
+      },
+      "k188": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k188/illustration.png",
+        "sha256": "6ddde347fefd492b268005ed6eeba316c5a4cb5fa09ce14ee899a3cd49d18322",
+        "last_modified": "2026-12-21T14:25:41+00:00"
+      },
+      "k189": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k189/illustration.png",
+        "sha256": "c561f54dc34781c1b69868ae912027fe8f32c4e0b7d3744d67cd44808b471c92",
+        "last_modified": "2026-12-21T14:25:42+00:00"
+      },
+      "k190": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k190/illustration.png",
+        "sha256": "8b4a32d384a1f5a73ed7eb47d2eca7e38d28a3657ae37de493da3c03c7248c98",
+        "last_modified": "2026-12-21T14:25:43+00:00"
+      },
+      "k191": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k191/illustration.png",
+        "sha256": "2f03ecac514a8906cabbac7e6ab3087d0fad76141d770d096bad650ff3e55479",
+        "last_modified": "2026-12-21T14:25:43+00:00"
+      },
+      "k192": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k192/illustration.png",
+        "sha256": "ec412946189e9dbca680d33358fa3cbacd56f7a57f00683f4139d59171989197",
+        "last_modified": "2026-12-21T14:25:44+00:00"
+      },
+      "k193": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k193/illustration.png",
+        "sha256": "dd5af88fa2568ef3e43eacd053b57285ab7aee9fe1350ca7e1e2ac189a690c15",
+        "last_modified": "2026-12-21T14:25:45+00:00"
+      },
+      "k194": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k194/illustration.png",
+        "sha256": "bd9dbb1f69fd97f113bbf5b3bfff6f1e787c6cf9943597356283deb06e2bfb54",
+        "last_modified": "2026-12-21T14:25:46+00:00"
+      },
+      "k195": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k195/illustration.png",
+        "sha256": "ed545586f245fe23d31a5aaf09d400ddfa7aef445873fdad35c1410c3c941215",
+        "last_modified": "2026-12-21T14:25:46+00:00"
+      },
+      "k196": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k196/illustration.png",
+        "sha256": "5c0524ad9e666e71506d84dbcc1046cbf19cc77d420131c923b0df5b1c14508b",
+        "last_modified": "2026-12-21T14:25:47+00:00"
+      },
+      "k197": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k197/illustration.png",
+        "sha256": "c57dd008ed3fe126e1faa98b09f5a9be3be4d18182415839ce8599c3a7b99cd8",
+        "last_modified": "2026-12-21T14:25:48+00:00"
+      },
+      "k198": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k198/illustration.png",
+        "sha256": "45f386672499f16e857348ee3a70f3ae4b6ad4faf34e0e600bc925868187b421",
+        "last_modified": "2026-12-21T14:25:49+00:00"
+      },
+      "k199": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k199/illustration.png",
+        "sha256": "9e733630f3ffa14c842900fc24fdc420f2a489d731c4598e32194f16f7e6dc0b",
+        "last_modified": "2026-12-21T14:25:50+00:00"
+      },
+      "k200": {
+        "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k200/illustration.png",
+        "sha256": "20656cfd7c48b6cf99480518f510e87bf66387cbd1128cba2d79aec67bbb061c",
+        "last_modified": "2026-12-21T14:25:50+00:00"
+      }
+    }
+  },
+  "reviews": {
+    "k51": {
+      "id": "k51",
+      "name": "Quinn",
+      "job_id": "aijob-e00tak395xf23s16yw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k51/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 488,
+      "tokens_out": 26,
+      "image_sha256": "fb0867a3077de2bbe2c19d3f6a8433374e14e31500515e423ecceaf83e317059",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k53": {
+      "id": "k53",
+      "name": "Tina",
+      "job_id": "aijob-e00tak395xf23s16yw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k53/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "f9cc446acad30d9f46a90635f810409121db1365a0738d495ac18ca1fd56c44e",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the brief."
+    },
+    "k58": {
+      "id": "k58",
+      "name": "Tina",
+      "job_id": "aijob-e00tak395xf23s16yw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k58/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "8eb54dea75f2b8ab8b2151480e15d0c723bbd0ada202a5944543bb2d62d4252d",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k52": {
+      "id": "k52",
+      "name": "Alex",
+      "job_id": "aijob-e00tak395xf23s16yw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k52/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 78,
+      "image_sha256": "64c49c26690560f6ba07bb63f926fd9f92f9d60edb1b1b2e46507775057856ee",
+      "reasons": [
+        "There are readable words on the comic books.",
+        "There are logos/signatures on the image."
+      ],
+      "fix": "Regenerate the image and specifically instruct the model to avoid any readable text or logos on the comic books. Emphasize that the focus should be on the visual of comic books, not their content."
+    },
+    "k54": {
+      "id": "k54",
+      "name": "Noah",
+      "job_id": "aijob-e00tak395xf23s16yw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k54/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 488,
+      "tokens_out": 26,
+      "image_sha256": "dd367a675629e7fe6c3cd932705698a60a2d80bcaa9eee4c24be69c7ed3635a4",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k57": {
+      "id": "k57",
+      "name": "Xander",
+      "job_id": "aijob-e00tak395xf23s16yw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k57/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "627bc347cf268b6b49d3c76f6286692806cc46d75db5cca7bca87db277320613",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    "k60": {
+      "id": "k60",
+      "name": "Iris",
+      "job_id": "aijob-e00tak395xf23s16yw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k60/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 488,
+      "tokens_out": 26,
+      "image_sha256": "f7813b317f8f40bd32957ad83a6dc9378cab4b6dd7b1c577ee35bdaf2655292c",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k61": {
+      "id": "k61",
+      "name": "Frank",
+      "job_id": "aijob-e00tak395xf23s16yw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k61/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 488,
+      "tokens_out": 26,
+      "image_sha256": "b1681624da880ea1ac2062176467f78b94048e461368f8d1dcfb3daf50108f9e",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k55": {
+      "id": "k55",
+      "name": "Adam",
+      "job_id": "aijob-e00tak395xf23s16yw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k55/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 135,
+      "image_sha256": "dd5af88fa2568ef3e43eacd053b57285ab7aee9fe1350ca7e1e2ac189a690c15",
+      "reasons": [
+        "The prompt asks for Imugi playing *with* Unicorns, but the illustration shows a purple baby dragon with a unicorn *horn* and another purple baby dragon. This is not the same as playing with unicorns.",
+        "The prompt asks for multiple Unicorns, but the illustration only shows one horn."
+      ],
+      "fix": "Rewrite the prompt to be more specific about the interaction between the dragon and the unicorns. For example: 'Storybook scene: Imugi, a little purple baby dragon, happily playing with several colorful Unicorns in a snowy forest. The unicorns are frolicking and interacting with the dragon.'"
+    },
+    "k63": {
+      "id": "k63",
+      "name": "Zara",
+      "job_id": "aijob-e00tak395xf23s16yw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k63/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 498,
+      "tokens_out": 26,
+      "image_sha256": "c654da19ea4087441fc8e32b6bdfd8a33ffdde83597d5119d15d35c48b591882",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k62": {
+      "id": "k62",
+      "name": "Ethan",
+      "job_id": "aijob-e00tak395xf23s16yw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k62/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 488,
+      "tokens_out": 102,
+      "image_sha256": "7595a83312324599e6128263619950e0db506f2b95d30f9f6e0abbea6664a45f",
+      "reasons": [
+        "There are signatures/logos visible in the bottom corners of the image.",
+        "The scene is a bit too detailed and complex for a storybook illustration - it feels more like a finished painting than a simple scene."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no signatures' or 'no text'. Also, add 'simple background' or 'minimalist style' to the prompt to encourage a more storybook-like aesthetic."
+    },
+    "k67": {
+      "id": "k67",
+      "name": "Xander",
+      "job_id": "aijob-e00tak395xf23s16yw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k67/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 49,
+      "image_sha256": "080537e301fb43d712ec4ed49fbc4f8fa1d6a59e4f621c825ebf24a36dde62b0",
+      "reasons": [
+        "There are signatures/logos visible in the bottom corners of the image."
+      ],
+      "fix": "Add 'Must not show: signatures, watermarks, logos' to the prompt."
+    },
+    "k68": {
+      "id": "k68",
+      "name": "Mia",
+      "job_id": "aijob-e00tak395xf23s16yw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k68/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 84,
+      "image_sha256": "af52931b8199e5d161e6c4d5505d5d79705f296f993aba2f1221d761f215a62e",
+      "reasons": [
+        "The music player has readable numbers on the display.",
+        "The music player has a visual element that resembles a logo (the waveform)."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no numbers' and 'no recognizable visual elements on the music player screen, such as waveforms or equalizers'. Also, emphasize a simpler music player design."
+    },
+    "k64": {
+      "id": "k64",
+      "name": "Daisy",
+      "job_id": "aijob-e00tak395xf23s16yw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k64/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "553043afb4dc249f3eb9af367d3174fd4ba6c1d09bf6b7974b7fc28aac7b221e",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k69": {
+      "id": "k69",
+      "name": "Peter",
+      "job_id": "aijob-e00tak395xf23s16yw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k69/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "9e733630f3ffa14c842900fc24fdc420f2a489d731c4598e32194f16f7e6dc0b",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the brief."
+    },
+    "k70": {
+      "id": "k70",
+      "name": "Brooke",
+      "job_id": "aijob-e00tak395xf23s16yw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k70/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "b04a08f0b0744ae02f70fc4a0a4dbb5ebf466802ea99b8eee44f40bbecb5b586",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k72": {
+      "id": "k72",
+      "name": "Seth",
+      "job_id": "aijob-e00tak395xf23s16yw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k72/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "12cd9af3e65012c82a90de0368f2255f606c44d6d518899cec137aa91bb92068",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    "k71": {
+      "id": "k71",
+      "name": "Hannah",
+      "job_id": "aijob-e00tak395xf23s16yw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k71/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "12cd9af3e65012c82a90de0368f2255f606c44d6d518899cec137aa91bb92068",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    "k74": {
+      "id": "k74",
+      "name": "Henry",
+      "job_id": "aijob-e00tak395xf23s16yw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k74/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 76,
+      "image_sha256": "85087ba8ea3f00c918d51ba7c1138bfdc5b08ff6ad593e9630961cb182408808",
+      "reasons": [
+        "The illustration does not show a fairy wand.",
+        "The illustration shows a signature which could be considered a logo."
+      ],
+      "fix": "Revise the prompt to explicitly request the dragon be *holding* or *playing with* a fairy wand. Add 'no signature' to the 'Must not show' list."
+    },
+    "k73": {
+      "id": "k73",
+      "name": "Mia",
+      "job_id": "aijob-e00tak395xf23s16yw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k73/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 90,
+      "image_sha256": "6e060ecdda7c6aae92aaf204e1efcc6d5e953ca44ef818e76b4c3a5faca9c25b",
+      "reasons": [
+        "The tiara is missing. The prompt specifically requests the dragon to be playing with a tiara."
+      ],
+      "fix": "Add 'wearing a tiara' or 'playing with a tiara' to the prompt to ensure the tiara is included in the image. For example: 'Storybook scene: Imugi, a little purple baby dragon, playing with a tiara.'"
+    },
+    "k75": {
+      "id": "k75",
+      "name": "Noah",
+      "job_id": "aijob-e00tak395xf23s16yw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k75/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 494,
+      "tokens_out": 121,
+      "image_sha256": "05dbac74428d69a9b3a68f4a332cefc43b187ca664089d828c7dca1c63546284",
+      "reasons": [
+        "The book appears to be a general book, not specifically a fishing guide book.",
+        "There are some potentially readable marks on the pages of the book."
+      ],
+      "fix": "Refine the prompt to explicitly state the book is a 'fishing guide book' with illustrations of fish, and request that the text within the book is illegible or absent. For example: 'Storybook scene: Imugi, a little purple baby dragon, studying a fishing guide book filled with illustrations of fish. The text in the book should be illegible.'"
+    },
+    "k59": {
+      "id": "k59",
+      "name": "Zoe",
+      "job_id": "aijob-e00tak395xf23s16yw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k59/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 87,
+      "image_sha256": "c561f54dc34781c1b69868ae912027fe8f32c4e0b7d3744d67cd44808b471c92",
+      "reasons": [
+        "The illustration shows a purple baby dragon, but does not show a ballet outfit.",
+        "There are readable words/signatures in the image."
+      ],
+      "fix": "Revise the prompt to explicitly state the dragon should be *wearing* or *playing with* a ballet outfit. Add 'no signature' or 'no text' to the 'must not show' section."
+    },
+    "k65": {
+      "id": "k65",
+      "name": "Kate",
+      "job_id": "aijob-e00tak395xf23s16yw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k65/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 73,
+      "image_sha256": "625ae81968b11f49aa6a8e0327c052a1cd04a0ae65d11c95d3f829102db050d7",
+      "reasons": [
+        "The gift shown is boots, not dance shoes.",
+        "There is a logo in the bottom right corner."
+      ],
+      "fix": "Change 'Dance shoes' to 'boots' in the prompt. Remove the logo from the prompt by adding 'no logos' to the 'Must not show' section."
+    },
+    "k66": {
+      "id": "k66",
+      "name": "Nora",
+      "job_id": "aijob-e00tak395xf23s16yw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k66/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 90,
+      "image_sha256": "9ffa9b06951ac128c456717af80cef4ca4b59503fc9a30ba291899cec2478bf6",
+      "reasons": [
+        "There are readable words on the dollhouse ('LAB' and potentially others).",
+        "There is a signature/logo in the bottom right corner."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no text' or 'no writing' and 'no signatures/logos'.  Specifically add 'no writing on the dollhouse' to the 'Must not show' section."
+    },
+    "k56": {
+      "id": "k56",
+      "name": "Xara",
+      "job_id": "aijob-e00tak395xf23s16yw",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g3/cards/k56/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 145,
+      "image_sha256": "d01d91b669d86687bec78f358df4ad79995830ca6e914cd5c7ce9a12df984af0",
+      "reasons": [
+        "The illustration shows baby dragons, but not dinosaurs as requested in 'Must show: a purple baby dragon; this gift: Dinosaurs.'",
+        "There is a signature visible, which violates 'Must not show: logos'."
+      ],
+      "fix": "Revise the prompt to explicitly state 'Imugi, a little purple baby dragon, playing *with* dinosaurs' and add 'no signatures' to the 'Must not show' list. For example: 'Storybook scene: Imugi, a little purple baby dragon, playing with dinosaurs. Must show: a purple baby dragon; dinosaurs. Must not show: people, readable words, logos, signatures.'"
+    },
+    "k33": {
+      "id": "k33",
+      "name": "Uma",
+      "job_id": "aijob-e00jp7w861xba02mxf",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k33/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 492,
+      "tokens_out": 26,
+      "image_sha256": "ec412946189e9dbca680d33358fa3cbacd56f7a57f00683f4139d59171989197",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k34": {
+      "id": "k34",
+      "name": "Xara",
+      "job_id": "aijob-e00jp7w861xba02mxf",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k34/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "080537e301fb43d712ec4ed49fbc4f8fa1d6a59e4f621c825ebf24a36dde62b0",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k28": {
+      "id": "k28",
+      "name": "Uma",
+      "job_id": "aijob-e00jp7w861xba02mxf",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k28/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 90,
+      "image_sha256": "6e060ecdda7c6aae92aaf204e1efcc6d5e953ca44ef818e76b4c3a5faca9c25b",
+      "reasons": [
+        "The tiara is missing. The prompt specifically requests the dragon to be playing with a tiara."
+      ],
+      "fix": "Add 'wearing a tiara' or 'playing with a tiara' to the prompt to ensure the tiara is included in the image. For example: 'Storybook scene: Imugi, a little purple baby dragon, playing with a tiara.'"
+    },
+    "k26": {
+      "id": "k26",
+      "name": "Kara",
+      "job_id": "aijob-e00jp7w861xba02mxf",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k26/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 110,
+      "image_sha256": "574eca5fc144953afbeda87ec38edafadc4f12bc1569dfe590c305f0d6ff2921",
+      "reasons": [
+        "The illustration shows a house toy, not horse toys.",
+        "The scene is wintery, but the brief doesn't mention a season or setting."
+      ],
+      "fix": "Change the prompt to 'Storybook scene: Imugi, a little purple baby dragon, playing with Horse toys. Must show: a purple baby dragon; this gift: Horse toys. Must not show: people, readable words, logos.' and add 'horse toys' to the scene instead of a house."
+    },
+    "k27": {
+      "id": "k27",
+      "name": "Kate",
+      "job_id": "aijob-e00jp7w861xba02mxf",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k27/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 488,
+      "tokens_out": 26,
+      "image_sha256": "bd1b68ce60d2a986fb1121a2aaadfc920bb2bcd8925bf4a455988af41ef33e57",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k29": {
+      "id": "k29",
+      "name": "Adam",
+      "job_id": "aijob-e00jp7w861xba02mxf",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k29/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 496,
+      "tokens_out": 26,
+      "image_sha256": "12404b6a343db65e6f7427a0a31cae001cb62bdfa5d252afef6a492dcdf56820",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k32": {
+      "id": "k32",
+      "name": "Leo",
+      "job_id": "aijob-e00jp7w861xba02mxf",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k32/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 504,
+      "tokens_out": 162,
+      "image_sha256": "a6a0419f876c1cd12d2818a491d1e0aa6d49f8a9f78cd55f80e201242600e349",
+      "reasons": [
+        "The magic kit is present, but doesn't clearly show a top hat and wand. It looks more like a box with various items inside, and the wand is very small and indistinct.",
+        "There are readable words on the side of the box."
+      ],
+      "fix": "Revise the prompt to specifically request a clearly visible top hat and wand as part of the magic kit, and to emphasize the absence of any readable text. For example: 'Storybook scene: Imugi, a little purple baby dragon, playing with a magic kit *containing a prominent top hat and wand*. Must show: a purple baby dragon; this gift: a magic kit with a top hat and wand. Must not show: people, readable words, logos.'"
+    },
+    "k37": {
+      "id": "k37",
+      "name": "Paul",
+      "job_id": "aijob-e00jp7w861xba02mxf",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k37/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 488,
+      "tokens_out": 26,
+      "image_sha256": "fb0867a3077de2bbe2c19d3f6a8433374e14e31500515e423ecceaf83e317059",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k31": {
+      "id": "k31",
+      "name": "Victor",
+      "job_id": "aijob-e00jp7w861xba02mxf",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k31/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 488,
+      "tokens_out": 54,
+      "image_sha256": "f23b3286352904acc22c73d702cc2dc913fd81f439c1caf2e24b79587af76891",
+      "reasons": [
+        "There is a signature/logo visible in the bottom right corner of the image."
+      ],
+      "fix": "Regenerate the image and add 'no signature' or 'no logos' to the prompt."
+    },
+    "k38": {
+      "id": "k38",
+      "name": "Isla",
+      "job_id": "aijob-e00jp7w861xba02mxf",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k38/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 494,
+      "tokens_out": 26,
+      "image_sha256": "b336c314e6c29299a4702927afe240d969df1a0bb2f7816cf87b46cffd38a8cb",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k40": {
+      "id": "k40",
+      "name": "Peter",
+      "job_id": "aijob-e00jp7w861xba02mxf",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k40/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "ed9bd46675a4c518a12848df4f7f48876b7c03fea74e624f9b74439bde5fdd36",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k36": {
+      "id": "k36",
+      "name": "Yuki",
+      "job_id": "aijob-e00jp7w861xba02mxf",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k36/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 504,
+      "tokens_out": 96,
+      "image_sha256": "ed545586f245fe23d31a5aaf09d400ddfa7aef445873fdad35c1410c3c941215",
+      "reasons": [
+        "There are readable words/a signature in the bottom left and right corners of the image.",
+        "The filament is not clearly a spool, it's more of a tangled mess."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no signatures or text' and 'a neatly wound spool of colorful 3D printer filament'. Consider adding 'seen from a slightly low angle' to emphasize the spool."
+    },
+    "k35": {
+      "id": "k35",
+      "name": "Ian",
+      "job_id": "aijob-e00jp7w861xba02mxf",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k35/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 496,
+      "tokens_out": 169,
+      "image_sha256": "a599fbf1ac218fbbeb0f9768e97936ff8b03a4aa4514526cdd8e6528d8694de8",
+      "reasons": [
+        "There are signatures/logos visible in the bottom corners of the image.",
+        "The scene is set in front of a window with a snowy landscape, which isn't specified in the prompt and detracts from the focus on the dragon and its gift."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no signatures or logos' and remove the window/snowy landscape.  Consider adding 'simple background' to the prompt to ensure focus remains on the dragon and gift.  For example: 'Storybook scene: Imugi, a little purple baby dragon, playing with colorful sewing patterns and fabric. Simple background. Must show: a purple baby dragon; this gift: colorful sewing patterns and fabric. Must not show: people, readable words, logos, windows.'"
+    },
+    "k41": {
+      "id": "k41",
+      "name": "Uma",
+      "job_id": "aijob-e00jp7w861xba02mxf",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k41/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 504,
+      "tokens_out": 104,
+      "image_sha256": "a6a0419f876c1cd12d2818a491d1e0aa6d49f8a9f78cd55f80e201242600e349",
+      "reasons": [
+        "The magic kit is present, but doesn't clearly show a top hat and wand. It looks more like a box with various items inside.",
+        "There are readable words on the side of the box."
+      ],
+      "fix": "Revise the prompt to specifically request a magic kit *with a clearly visible top hat and wand*. Also, add 'no text' to the 'Must not show' list to avoid any readable words appearing in the image."
+    },
+    "k45": {
+      "id": "k45",
+      "name": "Sam",
+      "job_id": "aijob-e00jp7w861xba02mxf",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k45/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 90,
+      "image_sha256": "6e060ecdda7c6aae92aaf204e1efcc6d5e953ca44ef818e76b4c3a5faca9c25b",
+      "reasons": [
+        "The tiara is missing. The prompt specifically requests the dragon to be playing with a tiara."
+      ],
+      "fix": "Add 'wearing a tiara' or 'playing with a tiara' to the prompt to ensure the tiara is included in the image. For example: 'Storybook scene: Imugi, a little purple baby dragon, playing with a tiara.'"
+    },
+    "k43": {
+      "id": "k43",
+      "name": "Xara",
+      "job_id": "aijob-e00jp7w861xba02mxf",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k43/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 86,
+      "image_sha256": "6e060ecdda7c6aae92aaf204e1efcc6d5e953ca44ef818e76b4c3a5faca9c25b",
+      "reasons": [
+        "The tiara is missing from the scene.",
+        "There are readable words ('Cory' and a signature) in the image."
+      ],
+      "fix": "Revise the prompt to explicitly state 'Imugi, a little purple baby dragon, playing with a tiara on its head.' and add 'no text or signatures' to the 'Must not show' section."
+    },
+    "k30": {
+      "id": "k30",
+      "name": "Leo",
+      "job_id": "aijob-e00jp7w861xba02mxf",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k30/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 92,
+      "image_sha256": "9719f78a6b8fe5bf4a363be4ca6e5bf02319d4755f134481db3932c677c9c4a0",
+      "reasons": [
+        "The book appears to be a regular book, not specifically a recipe book.",
+        "There is a logo/signature in the bottom right corner."
+      ],
+      "fix": "Revise the prompt to explicitly state the book should have cooking-related imagery (e.g., drawings of food, kitchen utensils). Add 'no signature' or 'no logos' to the 'Must not show' section."
+    },
+    "k47": {
+      "id": "k47",
+      "name": "Fiona",
+      "job_id": "aijob-e00jp7w861xba02mxf",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k47/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "4cc4e612033572471986c9b05203741bd5aaadc247108eb91f24780cb204d002",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    "k01": {
+      "id": "k01",
+      "name": "Emma",
+      "job_id": "aijob-e00hthp7w2qnce0265",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-first/cards/k01/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "8de6a5080a4b6eeff6c5e9af405409cd91a00397d21ca0fb8457db2955bd1a9d",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k46": {
+      "id": "k46",
+      "name": "Alice",
+      "job_id": "aijob-e00jp7w861xba02mxf",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k46/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 152,
+      "image_sha256": "45f386672499f16e857348ee3a70f3ae4b6ad4faf34e0e600bc925868187b421",
+      "reasons": [
+        "The illustration shows a person (a little girl) which is explicitly forbidden in 'Must not show: people'",
+        "The prompt asks for a Princess dress to be a gift, implying it should be interacted with by the dragon, but the girl is wearing it."
+      ],
+      "fix": "Rewrite the prompt to emphasize the dragon interacting with the dress, and explicitly state 'no people'. For example: 'Storybook scene: Imugi, a little purple baby dragon, playing *with* a Princess dress. The dress should be lying on the floor or being held by the dragon. Must show: a purple baby dragon; a Princess dress. Must not show: people, readable words, logos.'"
+    },
+    "k02": {
+      "id": "k02",
+      "name": "Lucas",
+      "job_id": "aijob-e00hthp7w2qnce0265",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-first/cards/k02/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 494,
+      "tokens_out": 26,
+      "image_sha256": "7b3f1d5d4bac00b7520be9faa59a162e099118e8e24a7a4d8b04ac4e4853fffa",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k42": {
+      "id": "k42",
+      "name": "Seth",
+      "job_id": "aijob-e00jp7w861xba02mxf",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k42/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 87,
+      "image_sha256": "c561f54dc34781c1b69868ae912027fe8f32c4e0b7d3744d67cd44808b471c92",
+      "reasons": [
+        "The illustration shows a purple baby dragon, but does not show a ballet outfit.",
+        "There are readable words/signatures in the image."
+      ],
+      "fix": "Revise the prompt to explicitly state the dragon should be *wearing* or *playing with* a ballet outfit. Add 'no signature' or 'no text' to the 'must not show' section."
+    },
+    "k49": {
+      "id": "k49",
+      "name": "Tina",
+      "job_id": "aijob-e00jp7w861xba02mxf",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k49/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 108,
+      "image_sha256": "e8043fd855d3e0c9517ecd80b03bf997528e8d7b9bfc1bf94358f35452307206",
+      "reasons": [
+        "The illustration shows the dragon *in* a sleeping bag, not *playing with* a sleeping bag. The prompt specifically requests playing.",
+        "There are signatures visible in the bottom corners, which could be considered logos."
+      ],
+      "fix": "Change the prompt to 'Storybook scene: Imugi, a little purple baby dragon, playing *with* a sleeping bag. The dragon should be interacting with the sleeping bag, not inside it. Remove any artist signatures or logos.'"
+    },
+    "k50": {
+      "id": "k50",
+      "name": "Uma",
+      "job_id": "aijob-e00jp7w861xba02mxf",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k50/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 109,
+      "image_sha256": "e8043fd855d3e0c9517ecd80b03bf997528e8d7b9bfc1bf94358f35452307206",
+      "reasons": [
+        "The illustration shows the dragon *in* a sleeping bag, not *playing with* a sleeping bag. The prompt specifically asks for playing with it.",
+        "There are signatures visible in the bottom corners, which are effectively logos."
+      ],
+      "fix": "Change the prompt to 'Storybook scene: Imugi, a little purple baby dragon, playing *with* a sleeping bag. The dragon should be interacting with the sleeping bag, not inside it. Remove any signatures or logos.'"
+    },
+    "k39": {
+      "id": "k39",
+      "name": "Owen",
+      "job_id": "aijob-e00jp7w861xba02mxf",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k39/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 500,
+      "tokens_out": 114,
+      "image_sha256": "5890985dabbf40528f736a21c1585fa901f2dacbf7d29b6f312ed6d8ee5b8bd6",
+      "reasons": [
+        "The craft kit is present, but the paper and glue are not clearly visible. It's more of a collection of colorful shapes.",
+        "The scene is overly detailed with Christmas lights and a snowy background which wasn't requested and distracts from the main subject."
+      ],
+      "fix": "Revise the prompt to specifically request 'a purple baby dragon playing with a craft kit that includes visible paper and glue'. Also, simplify the background to be less distracting, perhaps a plain wall or a simple room."
+    },
+    "k05": {
+      "id": "k05",
+      "name": "Mika",
+      "job_id": "aijob-e00hthp7w2qnce0265",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-first/cards/k05/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 50,
+      "image_sha256": "47848271b5ec37cf3e8171176032e5b2ab2ecc545b0ba4252464ee02156fe497",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief. A purple baby dragon is present, along with a microscope. There are no people, readable words, or logos visible."
+    },
+    "k44": {
+      "id": "k44",
+      "name": "Owen",
+      "job_id": "aijob-e00jp7w861xba02mxf",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k44/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 96,
+      "image_sha256": "9ffa9b06951ac128c456717af80cef4ca4b59503fc9a30ba291899cec2478bf6",
+      "reasons": [
+        "There are readable words on the dollhouse ('LAB' and potentially others).",
+        "There is a signature/logo in the bottom right corner."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no text' or 'no writing' and 'no signatures/logos'.  Specifically add 'The dollhouse should not have any readable text on it.' and 'Do not include any signatures or logos.'"
+    },
+    "k04": {
+      "id": "k04",
+      "name": "Sofia",
+      "job_id": "aijob-e00hthp7w2qnce0265",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-first/cards/k04/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 492,
+      "tokens_out": 26,
+      "image_sha256": "d1160b678d26532f2a4083015efb739500eb95c7ed9d3dd99aaf6a398de6351e",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k48": {
+      "id": "k48",
+      "name": "Frank",
+      "job_id": "aijob-e00jp7w861xba02mxf",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g2/cards/k48/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 492,
+      "tokens_out": 99,
+      "image_sha256": "83a10c4dd71dfc0803908cb9ee2705ed1767a4d7d5e3cb2e9c40702d33ab7593",
+      "reasons": [
+        "The illustration does not show a hula hoop.",
+        "The scene is indoors looking out a window, not a general storybook scene."
+      ],
+      "fix": "Revise the prompt to specifically request the dragon playing *with* a hula hoop and to specify an outdoor storybook scene. For example: 'Storybook scene: Imugi, a little purple baby dragon, playing with a hula hoop in a grassy field.'"
+    },
+    "k03": {
+      "id": "k03",
+      "name": "Noah",
+      "job_id": "aijob-e00hthp7w2qnce0265",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-first/cards/k03/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 492,
+      "tokens_out": 91,
+      "image_sha256": "ec167dd06176e88718246e434efebf1879706c4152bf35eb590f71b51f22b490",
+      "reasons": [
+        "There are logos visible in the bottom left corner of the image ('Corlytom' and another logo).",
+        "There are readable words on the box of the robot kit."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no logos' and 'no readable text on any objects'. Consider adding 'simple shapes' to the description of the robot kit to avoid detailed packaging."
+    },
+    "k82": {
+      "id": "k82",
+      "name": "Eva",
+      "job_id": "aijob-e00qqnrrt63bsdjqj0",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k82/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "627bc347cf268b6b49d3c76f6286692806cc46d75db5cca7bca87db277320613",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    "k83": {
+      "id": "k83",
+      "name": "Henry",
+      "job_id": "aijob-e00qqnrrt63bsdjqj0",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k83/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 492,
+      "tokens_out": 26,
+      "image_sha256": "830f483db1e2bcc78ca67a473331adb5306781fee8f0ace13f650f6d474277e4",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k76": {
+      "id": "k76",
+      "name": "Seth",
+      "job_id": "aijob-e00qqnrrt63bsdjqj0",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k76/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "bf031723964e1f704262c1d68936e70f4e16b3c5c4e74aed1dbd4e92ffced72c",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k79": {
+      "id": "k79",
+      "name": "Paul",
+      "job_id": "aijob-e00qqnrrt63bsdjqj0",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k79/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 66,
+      "image_sha256": "e2f0d4c6453ad2bdc485275adb9b052cd99c6691060de2738471a84db4ed43c8",
+      "reasons": [
+        "There are readable words/signatures in the bottom left and right corners of the image ('Coryryn' and 'Bega')."
+      ],
+      "fix": "Add 'no signature, no text' to the prompt to avoid any readable words or signatures in the image."
+    },
+    "k85": {
+      "id": "k85",
+      "name": "Kara",
+      "job_id": "aijob-e00qqnrrt63bsdjqj0",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k85/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 488,
+      "tokens_out": 26,
+      "image_sha256": "582b5f741d0473472eca3a141b53390f68e2da774bf81f49342a491b9dfd78e2",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k81": {
+      "id": "k81",
+      "name": "Riley",
+      "job_id": "aijob-e00qqnrrt63bsdjqj0",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k81/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "12f07056d24a86715bb4fa7756c42e63223724c4ff30f25cd7eaf30b5532676e",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k84": {
+      "id": "k84",
+      "name": "Yara",
+      "job_id": "aijob-e00qqnrrt63bsdjqj0",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k84/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 488,
+      "tokens_out": 54,
+      "image_sha256": "f23b3286352904acc22c73d702cc2dc913fd81f439c1caf2e24b79587af76891",
+      "reasons": [
+        "There is a signature/logo visible in the bottom right corner of the image."
+      ],
+      "fix": "Revise the prompt to explicitly state 'Must not show: signatures, watermarks, or logos.'"
+    },
+    "k86": {
+      "id": "k86",
+      "name": "Zoe",
+      "job_id": "aijob-e00qqnrrt63bsdjqj0",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k86/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "b04a08f0b0744ae02f70fc4a0a4dbb5ebf466802ea99b8eee44f40bbecb5b586",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k77": {
+      "id": "k77",
+      "name": "Iris",
+      "job_id": "aijob-e00qqnrrt63bsdjqj0",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k77/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 494,
+      "tokens_out": 26,
+      "image_sha256": "82fda4384fe7ef5bac7fbb80368afe40379b05a65ff0c32c59ab4236105c6b2e",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k78": {
+      "id": "k78",
+      "name": "Mia",
+      "job_id": "aijob-e00qqnrrt63bsdjqj0",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k78/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 114,
+      "image_sha256": "07e74ec748202dc3399e5bab996c12652a8c8297d514041f3bfc9bbee8dcecb1",
+      "reasons": [
+        "There are readable words on the screen of the coding kit.",
+        "The coding kit is not clearly defined as a 'kit' - it appears to be a single device with some attached blocks, rather than a collection of components."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no text on the screen' and 'a coding kit consisting of multiple components like wires, sensors, and a central board'. Also, emphasize the 'baby' aspect of the dragon to ensure it looks very young."
+    },
+    "k87": {
+      "id": "k87",
+      "name": "Alex",
+      "job_id": "aijob-e00qqnrrt63bsdjqj0",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k87/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 492,
+      "tokens_out": 26,
+      "image_sha256": "ec412946189e9dbca680d33358fa3cbacd56f7a57f00683f4139d59171989197",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k88": {
+      "id": "k88",
+      "name": "Quinn",
+      "job_id": "aijob-e00qqnrrt63bsdjqj0",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k88/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 488,
+      "tokens_out": 26,
+      "image_sha256": "b1681624da880ea1ac2062176467f78b94048e461368f8d1dcfb3daf50108f9e",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k90": {
+      "id": "k90",
+      "name": "Gina",
+      "job_id": "aijob-e00qqnrrt63bsdjqj0",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k90/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "f49f610938ac777d675e44c84bd939ba17afd6994e1eb860bbb235b1a4c3a747",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k91": {
+      "id": "k91",
+      "name": "Ian",
+      "job_id": "aijob-e00qqnrrt63bsdjqj0",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k91/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 49,
+      "image_sha256": "080537e301fb43d712ec4ed49fbc4f8fa1d6a59e4f621c825ebf24a36dde62b0",
+      "reasons": [
+        "There are signatures/logos visible in the bottom corners of the image."
+      ],
+      "fix": "Add 'Must not show: signatures, watermarks, text' to the prompt."
+    },
+    "k93": {
+      "id": "k93",
+      "name": "Charlie",
+      "job_id": "aijob-e00qqnrrt63bsdjqj0",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k93/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 492,
+      "tokens_out": 26,
+      "image_sha256": "bdac07d9a71b72feaaf5f72cd15d48916a83f5722c2f0e384f12f58ba9f18906",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k94": {
+      "id": "k94",
+      "name": "Leo",
+      "job_id": "aijob-e00qqnrrt63bsdjqj0",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k94/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "080537e301fb43d712ec4ed49fbc4f8fa1d6a59e4f621c825ebf24a36dde62b0",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k92": {
+      "id": "k92",
+      "name": "Hugo",
+      "job_id": "aijob-e00qqnrrt63bsdjqj0",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k92/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "b04a08f0b0744ae02f70fc4a0a4dbb5ebf466802ea99b8eee44f40bbecb5b586",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the brief."
+    },
+    "k80": {
+      "id": "k80",
+      "name": "Emma",
+      "job_id": "aijob-e00qqnrrt63bsdjqj0",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k80/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 488,
+      "tokens_out": 76,
+      "image_sha256": "3d5cdbbe5d210b98b060f4a8c3c4a5bcd84efea5c2799ea6e45e9c4340e69ffa",
+      "reasons": [
+        "There are readable words on the book spines.",
+        "There appears to be a logo in the bottom right corner."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no text on the books' and 'no logos or signatures'. Consider adding 'stylized books with no discernible titles' to the prompt."
+    },
+    "k95": {
+      "id": "k95",
+      "name": "Xara",
+      "job_id": "aijob-e00qqnrrt63bsdjqj0",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k95/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 498,
+      "tokens_out": 76,
+      "image_sha256": "2128ff2bcdc159e66e49f77864f4c6117413d2460cc2f7ed54b56391f19ae013",
+      "reasons": [
+        "The camping tent is missing from the scene.",
+        "There is a signature/logo in the bottom right corner."
+      ],
+      "fix": "Revise the prompt to explicitly state 'Imugi, a little purple baby dragon, playing *with* a camping tent and a lantern. Ensure no signatures or logos are present.'"
+    },
+    "k99": {
+      "id": "k99",
+      "name": "Brooke",
+      "job_id": "aijob-e00qqnrrt63bsdjqj0",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k99/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "09cdcfab10bed27bbf0e06b41e8271aa67f95101f83ef5a82ff6a58449fb6e34",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k97": {
+      "id": "k97",
+      "name": "Ian",
+      "job_id": "aijob-e00qqnrrt63bsdjqj0",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k97/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 488,
+      "tokens_out": 26,
+      "image_sha256": "fb0867a3077de2bbe2c19d3f6a8433374e14e31500515e423ecceaf83e317059",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k96": {
+      "id": "k96",
+      "name": "Henry",
+      "job_id": "aijob-e00qqnrrt63bsdjqj0",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k96/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 86,
+      "image_sha256": "c8323d62e7a7b28339a4fc63098f3d57f9a5b90ce63469a584aea61abf11e715",
+      "reasons": [
+        "The gift is a suitcase, not a tackle box."
+      ],
+      "fix": "Change the prompt to 'Storybook scene: Imugi, a little purple baby dragon, playing with a suitcase.' or 'Storybook scene: Imugi, a little purple baby dragon, playing with a tackle box. The tackle box should be rectangular with compartments and fishing gear inside.'"
+    },
+    "k100": {
+      "id": "k100",
+      "name": "Victor",
+      "job_id": "aijob-e00qqnrrt63bsdjqj0",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k100/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 492,
+      "tokens_out": 110,
+      "image_sha256": "2f03ecac514a8906cabbac7e6ab3087d0fad76141d770d096bad650ff3e55479",
+      "reasons": [
+        "The 'star projector' is represented as a single star, not a projector that projects stars. It needs to be a device that *creates* stars, not just *be* a star."
+      ],
+      "fix": "Rewrite the prompt to be more specific about the star projector: 'Storybook scene: Imugi, a little purple baby dragon, playing with a star projector that is projecting stars onto the walls. The projector should be a visible device, not just a star shape.'"
+    },
+    "k89": {
+      "id": "k89",
+      "name": "Tara",
+      "job_id": "aijob-e00qqnrrt63bsdjqj0",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k89/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 488,
+      "tokens_out": 107,
+      "image_sha256": "4b1445e85bff5a572d45113f87d9ce91c8cdaf17f53ae261984c1706a37948d2",
+      "reasons": [
+        "There are readable numbers on the speaker display.",
+        "There is a signature/logo in the bottom right corner."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no numbers' and 'no signatures or logos'. For example: 'Storybook scene: Imugi, a little purple baby dragon, playing with speakers. Must show: a purple baby dragon; this gift: speakers. Must not show: people, readable words, numbers, logos, signatures.'"
+    },
+    "k102": {
+      "id": "k102",
+      "name": "Yuki",
+      "job_id": "aijob-e00krxzb0qx7rba90a",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k102/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 492,
+      "tokens_out": 26,
+      "image_sha256": "5c0524ad9e666e71506d84dbcc1046cbf19cc77d420131c923b0df5b1c14508b",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k101": {
+      "id": "k101",
+      "name": "Tina",
+      "job_id": "aijob-e00krxzb0qx7rba90a",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k101/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 54,
+      "image_sha256": "653d919af61caef4acd48087959d1b482533f6f2026e0122e12725ea18312c1e",
+      "reasons": [
+        "There are signatures/readable words in the image ('Cermoa' and 'Bec' in the bottom corners')."
+      ],
+      "fix": "Add 'no signature, no text' to the prompt."
+    },
+    "k103": {
+      "id": "k103",
+      "name": "Carter",
+      "job_id": "aijob-e00krxzb0qx7rba90a",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k103/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 85,
+      "image_sha256": "c8323d62e7a7b28339a4fc63098f3d57f9a5b90ce63469a584aea61abf11e715",
+      "reasons": [
+        "The gift is a suitcase, not a tackle box."
+      ],
+      "fix": "Change the prompt to 'Storybook scene: Imugi, a little purple baby dragon, playing with a suitcase.' or 'Storybook scene: Imugi, a little purple baby dragon, playing with a tackle box. The tackle box should be rectangular with compartments and a handle.'"
+    },
+    "k98": {
+      "id": "k98",
+      "name": "Caleb",
+      "job_id": "aijob-e00qqnrrt63bsdjqj0",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g4-retry1/cards/k98/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 500,
+      "tokens_out": 107,
+      "image_sha256": "5890985dabbf40528f736a21c1585fa901f2dacbf7d29b6f312ed6d8ee5b8bd6",
+      "reasons": [
+        "The craft kit is present, but the paper and glue are not clearly visible. It's more of a general art supply tray than a kit *with* paper and glue.",
+        "There are some illegible characters in the bottom right corner that could be interpreted as a logo."
+      ],
+      "fix": "Revise the prompt to specifically request 'a purple baby dragon playing with a craft kit that includes visible paper and glue. Ensure no logos or readable text are present.'"
+    },
+    "k105": {
+      "id": "k105",
+      "name": "Hannah",
+      "job_id": "aijob-e00krxzb0qx7rba90a",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k105/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 488,
+      "tokens_out": 95,
+      "image_sha256": "db03f14014364299ad8152824c3b160eb2085eff9433bcb31fcd063245d72c4e",
+      "reasons": [
+        "There are readable words in the scrapbook.",
+        "There appears to be a logo in the bottom right corner."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no text' and 'no signatures or logos' should be present in the image.  Specifically, add 'The scrapbook pages should be filled with abstract drawings and patterns, not readable text.' and 'No signatures or logos should be present.'"
+    },
+    "k104": {
+      "id": "k104",
+      "name": "Ruby",
+      "job_id": "aijob-e00krxzb0qx7rba90a",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k104/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 500,
+      "tokens_out": 26,
+      "image_sha256": "bd9dbb1f69fd97f113bbf5b3bfff6f1e787c6cf9943597356283deb06e2bfb54",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k106": {
+      "id": "k106",
+      "name": "Felix",
+      "job_id": "aijob-e00krxzb0qx7rba90a",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k106/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 496,
+      "tokens_out": 26,
+      "image_sha256": "12404b6a343db65e6f7427a0a31cae001cb62bdfa5d252afef6a492dcdf56820",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k111": {
+      "id": "k111",
+      "name": "Diana",
+      "job_id": "aijob-e00krxzb0qx7rba90a",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k111/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 492,
+      "tokens_out": 26,
+      "image_sha256": "5c0524ad9e666e71506d84dbcc1046cbf19cc77d420131c923b0df5b1c14508b",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k110": {
+      "id": "k110",
+      "name": "Bob",
+      "job_id": "aijob-e00krxzb0qx7rba90a",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k110/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 492,
+      "tokens_out": 26,
+      "image_sha256": "830f483db1e2bcc78ca67a473331adb5306781fee8f0ace13f650f6d474277e4",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k112": {
+      "id": "k112",
+      "name": "Diana",
+      "job_id": "aijob-e00krxzb0qx7rba90a",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k112/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "b04a08f0b0744ae02f70fc4a0a4dbb5ebf466802ea99b8eee44f40bbecb5b586",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k114": {
+      "id": "k114",
+      "name": "Lily",
+      "job_id": "aijob-e00krxzb0qx7rba90a",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k114/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 488,
+      "tokens_out": 56,
+      "image_sha256": "6e7376729f5436de2d93ed238e1e7a9141d9182721a5f22954732696880c76f2",
+      "reasons": [
+        "There is a signature visible in the bottom right corner, which is a logo."
+      ],
+      "fix": "Add 'no signature' or 'no text' to the 'must not show' list in the prompt."
+    },
+    "k108": {
+      "id": "k108",
+      "name": "Frank",
+      "job_id": "aijob-e00krxzb0qx7rba90a",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k108/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 488,
+      "tokens_out": 126,
+      "image_sha256": "058089f6b1a3f0be4843be38bf9c5b9c1fc6ca2b6321f10dd4e94d7892e18061",
+      "reasons": [
+        "There are readable words on the spines of the books in the bookcase.",
+        "There are logos/signatures in the bottom corners of the image."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no text on books' and 'no signatures or logos'. For example: 'Storybook scene: Imugi, a little purple baby dragon, playing with bookcase. Books on the bookcase should be colorful but have no readable text. Must show: a purple baby dragon; this gift: bookcase. Must not show: people, readable words, logos, signatures.'"
+    },
+    "k118": {
+      "id": "k118",
+      "name": "Yuki",
+      "job_id": "aijob-e00krxzb0qx7rba90a",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k118/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "12cd9af3e65012c82a90de0368f2255f606c44d6d518899cec137aa91bb92068",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    "k113": {
+      "id": "k113",
+      "name": "Iris",
+      "job_id": "aijob-e00krxzb0qx7rba90a",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k113/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 500,
+      "tokens_out": 26,
+      "image_sha256": "bd9dbb1f69fd97f113bbf5b3bfff6f1e787c6cf9943597356283deb06e2bfb54",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k116": {
+      "id": "k116",
+      "name": "Nora",
+      "job_id": "aijob-e00krxzb0qx7rba90a",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k116/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 488,
+      "tokens_out": 26,
+      "image_sha256": "dd367a675629e7fe6c3cd932705698a60a2d80bcaa9eee4c24be69c7ed3635a4",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k115": {
+      "id": "k115",
+      "name": "Uma",
+      "job_id": "aijob-e00krxzb0qx7rba90a",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k115/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "1d8e6f90667eb1bf8f9c201b80306902c6a70890e0a06d115f32fcdad5b0d8fa",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    "k117": {
+      "id": "k117",
+      "name": "Sara",
+      "job_id": "aijob-e00krxzb0qx7rba90a",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k117/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "cbf35391255fd7d19afa5f489d2641a9432bcab0dd47cb9fe1544a6db2dec5d0",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the brief."
+    },
+    "k119": {
+      "id": "k119",
+      "name": "Adam",
+      "job_id": "aijob-e00krxzb0qx7rba90a",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k119/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "627bc347cf268b6b49d3c76f6286692806cc46d75db5cca7bca87db277320613",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    "k109": {
+      "id": "k109",
+      "name": "Rose",
+      "job_id": "aijob-e00krxzb0qx7rba90a",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k109/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 496,
+      "tokens_out": 72,
+      "image_sha256": "6ddde347fefd492b268005ed6eeba316c5a4cb5fa09ce14ee899a3cd49d18322",
+      "reasons": [
+        "There is a signature with readable words at the bottom right of the image.",
+        "There is a signature with readable words at the bottom left of the image."
+      ],
+      "fix": "Add 'no signature' or 'no text' to the prompt to avoid the inclusion of signatures and readable words."
+    },
+    "k121": {
+      "id": "k121",
+      "name": "Xander",
+      "job_id": "aijob-e00krxzb0qx7rba90a",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k121/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 488,
+      "tokens_out": 26,
+      "image_sha256": "6c818486b02d4dfb634b484360747579b11da560368494c10c78d63fc5dc2b0e",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k122": {
+      "id": "k122",
+      "name": "Isla",
+      "job_id": "aijob-e00krxzb0qx7rba90a",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k122/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 16,
+      "image_sha256": "1d8e6f90667eb1bf8f9c201b80306902c6a70890e0a06d115f32fcdad5b0d8fa",
+      "reasons": [],
+      "fix": ""
+    },
+    "k123": {
+      "id": "k123",
+      "name": "Ian",
+      "job_id": "aijob-e00krxzb0qx7rba90a",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k123/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 76,
+      "image_sha256": "dd124ecb9e13f1252115558cf31c3363489f826aa731435c1837672425bf9a26",
+      "reasons": [
+        "There are readable words on the video game screens.",
+        "There are logos on the video game consoles."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no text or identifiable branding on the video games or consoles'. Also, emphasize the 'baby' aspect of the dragon to ensure it appears very young."
+    },
+    "k120": {
+      "id": "k120",
+      "name": "Vera",
+      "job_id": "aijob-e00krxzb0qx7rba90a",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k120/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 144,
+      "image_sha256": "45f386672499f16e857348ee3a70f3ae4b6ad4faf34e0e600bc925868187b421",
+      "reasons": [
+        "The illustration shows a person (a girl) which is explicitly forbidden in 'Must not show: people'",
+        "The prompt asks for a Princess dress as a gift, implying the dragon is *playing with* it. The illustration shows a girl *wearing* the dress."
+      ],
+      "fix": "Revise the prompt to: 'Storybook scene: Imugi, a little purple baby dragon, playing with a Princess dress. The dress should be separate from any people or creatures, perhaps lying on the floor or draped over furniture. Must show: a purple baby dragon; this gift: Princess dress. Must not show: people, readable words, logos.'"
+    },
+    "k124": {
+      "id": "k124",
+      "name": "Hannah",
+      "job_id": "aijob-e00krxzb0qx7rba90a",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k124/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "bb34980cc36b5243d8e0c76ff7e5ed3d0253b2aab72b7bc2155b19fa574a360e",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k125": {
+      "id": "k125",
+      "name": "Owen",
+      "job_id": "aijob-e00krxzb0qx7rba90a",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k125/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 494,
+      "tokens_out": 26,
+      "image_sha256": "226be95a537c9919f62330cceb6d5fc9bc22ac9beca0d2364ec01ebe55cf98fb",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k107": {
+      "id": "k107",
+      "name": "Kate",
+      "job_id": "aijob-e00krxzb0qx7rba90a",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g5/cards/k107/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 118,
+      "image_sha256": "9719f78a6b8fe5bf4a363be4ca6e5bf02319d4755f134481db3932c677c9c4a0",
+      "reasons": [
+        "The recipe book is present, but it's difficult to confirm it's a *recipe* book specifically. It could be any book.",
+        "There is a signature/logo in the bottom right corner of the image."
+      ],
+      "fix": "Revise the prompt to be more specific about the book being a recipe book (e.g., 'a purple baby dragon looking at an open recipe book with illustrations of food'). Add 'no signature' or 'no logos' to the 'Must not show' section."
+    },
+    "k131": {
+      "id": "k131",
+      "name": "Isla",
+      "job_id": "aijob-e00pkkmejr3vdcmdc8",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k131/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 492,
+      "tokens_out": 26,
+      "image_sha256": "5c0524ad9e666e71506d84dbcc1046cbf19cc77d420131c923b0df5b1c14508b",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k133": {
+      "id": "k133",
+      "name": "Kara",
+      "job_id": "aijob-e00pkkmejr3vdcmdc8",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k133/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "f49f610938ac777d675e44c84bd939ba17afd6994e1eb860bbb235b1a4c3a747",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    "k127": {
+      "id": "k127",
+      "name": "Owen",
+      "job_id": "aijob-e00pkkmejr3vdcmdc8",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k127/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 488,
+      "tokens_out": 56,
+      "image_sha256": "c55843f7a4946ba7345f133dd6084589c0f8cff389c50d5cc8a417d9a45e8976",
+      "reasons": [
+        "There is a signature visible in the bottom right corner, which is a logo."
+      ],
+      "fix": "Add 'no signature' or 'no logos' to the 'Must not show' list in the prompt."
+    },
+    "k128": {
+      "id": "k128",
+      "name": "Owen",
+      "job_id": "aijob-e00pkkmejr3vdcmdc8",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k128/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 488,
+      "tokens_out": 56,
+      "image_sha256": "c55843f7a4946ba7345f133dd6084589c0f8cff389c50d5cc8a417d9a45e8976",
+      "reasons": [
+        "There is a signature visible in the bottom right corner, which is a logo."
+      ],
+      "fix": "Add 'no signature' or 'no logos' to the 'Must not show' list in the prompt."
+    },
+    "k130": {
+      "id": "k130",
+      "name": "Yuki",
+      "job_id": "aijob-e00pkkmejr3vdcmdc8",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k130/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 84,
+      "image_sha256": "6e060ecdda7c6aae92aaf204e1efcc6d5e953ca44ef818e76b4c3a5faca9c25b",
+      "reasons": [
+        "The tiara is missing from the image.",
+        "There are readable words ('Cory' and a signature) in the image."
+      ],
+      "fix": "Revise the prompt to explicitly state 'Imugi, a little purple baby dragon, playing with a tiara on its head.' and add 'no text' to the 'Must not show' section."
+    },
+    "k129": {
+      "id": "k129",
+      "name": "Yara",
+      "job_id": "aijob-e00pkkmejr3vdcmdc8",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k129/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 87,
+      "image_sha256": "c8323d62e7a7b28339a4fc63098f3d57f9a5b90ce63469a584aea61abf11e715",
+      "reasons": [
+        "The gift is a suitcase, not a tackle box."
+      ],
+      "fix": "Change the prompt to 'Storybook scene: Imugi, a little purple baby dragon, playing with a suitcase.' or 'Storybook scene: Imugi, a little purple baby dragon, playing with a tackle box. The tackle box should be rectangular and have compartments and fishing gear inside.'"
+    },
+    "k134": {
+      "id": "k134",
+      "name": "Paul",
+      "job_id": "aijob-e00pkkmejr3vdcmdc8",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k134/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "09cdcfab10bed27bbf0e06b41e8271aa67f95101f83ef5a82ff6a58449fb6e34",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k132": {
+      "id": "k132",
+      "name": "Max",
+      "job_id": "aijob-e00pkkmejr3vdcmdc8",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k132/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "2541b27932906703c286905d939e6cdfb65938fa9a92d6b664b891e2c5939d71",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k135": {
+      "id": "k135",
+      "name": "Xara",
+      "job_id": "aijob-e00pkkmejr3vdcmdc8",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k135/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 69,
+      "image_sha256": "a9b6e66b95a8ef257295c8dd57baccc9552a8aa3d2fafc6ac387e6da3bb4f8d6",
+      "reasons": [
+        "The illustration does not show an astronaut costume.",
+        "There is a signature visible, which is a logo."
+      ],
+      "fix": "Revise the prompt to explicitly request the dragon *wearing* an astronaut costume. Add 'no signature' to the 'Must not show' list."
+    },
+    "k138": {
+      "id": "k138",
+      "name": "Bella",
+      "job_id": "aijob-e00pkkmejr3vdcmdc8",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k138/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "8eb54dea75f2b8ab8b2151480e15d0c723bbd0ada202a5944543bb2d62d4252d",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k136": {
+      "id": "k136",
+      "name": "Ethan",
+      "job_id": "aijob-e00pkkmejr3vdcmdc8",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k136/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 64,
+      "image_sha256": "64c49c26690560f6ba07bb63f926fd9f92f9d60edb1b1b2e46507775057856ee",
+      "reasons": [
+        "There are readable words on the comic books.",
+        "There are logos on the comic books."
+      ],
+      "fix": "Regenerate the image, ensuring the comic books have no readable text or logos. Focus on abstract designs or patterns on the covers instead."
+    },
+    "k137": {
+      "id": "k137",
+      "name": "Tina",
+      "job_id": "aijob-e00pkkmejr3vdcmdc8",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k137/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 86,
+      "image_sha256": "6e060ecdda7c6aae92aaf204e1efcc6d5e953ca44ef818e76b4c3a5faca9c25b",
+      "reasons": [
+        "The tiara is missing from the scene.",
+        "There are readable words ('Cory' and a signature) in the image."
+      ],
+      "fix": "Revise the prompt to explicitly state 'Imugi, a little purple baby dragon, playing with a tiara on its head.' and add 'no text or signatures' to the 'Must not show' list."
+    },
+    "k142": {
+      "id": "k142",
+      "name": "Tom",
+      "job_id": "aijob-e00pkkmejr3vdcmdc8",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k142/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 488,
+      "tokens_out": 16,
+      "image_sha256": "6c818486b02d4dfb634b484360747579b11da560368494c10c78d63fc5dc2b0e",
+      "reasons": [],
+      "fix": ""
+    },
+    "k144": {
+      "id": "k144",
+      "name": "Caleb",
+      "job_id": "aijob-e00pkkmejr3vdcmdc8",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k144/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 488,
+      "tokens_out": 26,
+      "image_sha256": "f5549693037da69f4057eb4c9fbb29949f239c28370e0d066fade372326d95c5",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k140": {
+      "id": "k140",
+      "name": "Owen",
+      "job_id": "aijob-e00pkkmejr3vdcmdc8",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k140/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 77,
+      "image_sha256": "85087ba8ea3f00c918d51ba7c1138bfdc5b08ff6ad593e9630961cb182408808",
+      "reasons": [
+        "The illustration does not show a fairy wand.",
+        "The illustration shows a signature which could be considered a logo."
+      ],
+      "fix": "Revise the prompt to explicitly request the dragon to be *holding* or *playing with* a fairy wand. Add 'no signature' to the 'Must not show' list."
+    },
+    "k147": {
+      "id": "k147",
+      "name": "Xara",
+      "job_id": "aijob-e00pkkmejr3vdcmdc8",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k147/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 488,
+      "tokens_out": 16,
+      "image_sha256": "f5549693037da69f4057eb4c9fbb29949f239c28370e0d066fade372326d95c5",
+      "reasons": [],
+      "fix": ""
+    },
+    "k145": {
+      "id": "k145",
+      "name": "Isla",
+      "job_id": "aijob-e00pkkmejr3vdcmdc8",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k145/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 82,
+      "image_sha256": "dd124ecb9e13f1252115558cf31c3363489f826aa731435c1837672425bf9a26",
+      "reasons": [
+        "There are readable words on the video game screens.",
+        "There appears to be a logo on the side of the arcade machine."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no text or logos on any screens or machines'. Also, emphasize the 'baby' aspect of the dragon to ensure it doesn't appear too mature."
+    },
+    "k139": {
+      "id": "k139",
+      "name": "Kara",
+      "job_id": "aijob-e00pkkmejr3vdcmdc8",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k139/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 494,
+      "tokens_out": 26,
+      "image_sha256": "226be95a537c9919f62330cceb6d5fc9bc22ac9beca0d2364ec01ebe55cf98fb",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k148": {
+      "id": "k148",
+      "name": "Zoe",
+      "job_id": "aijob-e00pkkmejr3vdcmdc8",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k148/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 494,
+      "tokens_out": 80,
+      "image_sha256": "8188c1056664f201a5590fc78be75d65d5375e76e42ba458f22a06c1214c4754",
+      "reasons": [
+        "Readable words are present on the book's pages."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no readable text' or 'illegible text' on the book. For example: 'Storybook scene: Imugi, a little purple baby dragon, playing with a nature guide book with illegible text.'"
+    },
+    "k146": {
+      "id": "k146",
+      "name": "Jake",
+      "job_id": "aijob-e00pkkmejr3vdcmdc8",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k146/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 124,
+      "image_sha256": "f49f610938ac777d675e44c84bd939ba17afd6994e1eb860bbb235b1a4c3a747",
+      "reasons": [
+        "There are readable words on the Karaoke machine screen.",
+        "There appears to be a signature/logo in the bottom right corner."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no text on the screen' and 'no signatures or logos'. For example: 'Storybook scene: Imugi, a little purple baby dragon, playing with a Karaoke machine. The screen of the karaoke machine should be blank. Must show: a purple baby dragon; this gift: Karaoke machine. Must not show: people, readable words, logos, signatures.'"
+    },
+    "k08": {
+      "id": "k08",
+      "name": "Freya",
+      "job_id": "aijob-e00dxvz0h1kypkf5sa",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k08/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "5f2c03b6448e80a7100e42abe96c8e88cedd67776f6cb9edb03ee136dbbda883",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k150": {
+      "id": "k150",
+      "name": "Diana",
+      "job_id": "aijob-e00pkkmejr3vdcmdc8",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k150/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 63,
+      "image_sha256": "653d919af61caef4acd48087959d1b482533f6f2026e0122e12725ea18312c1e",
+      "reasons": [
+        "There are signatures/readable words in the image ('Cermoa.oik' and 'Becq')."
+      ],
+      "fix": "Add 'no signature, no text' to the prompt to avoid any readable words or signatures in the image."
+    },
+    "k126": {
+      "id": "k126",
+      "name": "Owen",
+      "job_id": "aijob-e00pkkmejr3vdcmdc8",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k126/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 488,
+      "tokens_out": 75,
+      "image_sha256": "3d5cdbbe5d210b98b060f4a8c3c4a5bcd84efea5c2799ea6e45e9c4340e69ffa",
+      "reasons": [
+        "There are readable words on the book spines.",
+        "There is a logo in the bottom right corner."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no text on the books' and 'no logos or signatures'. Consider adding 'simple book designs' to encourage the model to avoid detailed text."
+    },
+    "k06": {
+      "id": "k06",
+      "name": "Aino",
+      "job_id": "aijob-e00dxvz0h1kypkf5sa",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k06/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 492,
+      "tokens_out": 103,
+      "image_sha256": "fa2f7cb99056e6a7da7a720898678be61bbeb56a68490452b161585740f2516b",
+      "reasons": [
+        "The illustration shows two purple baby dragons, but the brief only asks for one.",
+        "The illustration does not show a plush reindeer, it shows another dragon.",
+        "There are readable words/signatures in the bottom corners of the image."
+      ],
+      "fix": "Revise the prompt to specifically request 'one purple baby dragon playing with a plush reindeer'. Also, add 'no signatures' or 'no text' to the 'Must not show' section."
+    },
+    "k09": {
+      "id": "k09",
+      "name": "Leo",
+      "job_id": "aijob-e00dxvz0h1kypkf5sa",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k09/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "ed9bd46675a4c518a12848df4f7f48876b7c03fea74e624f9b74439bde5fdd36",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k143": {
+      "id": "k143",
+      "name": "Uma",
+      "job_id": "aijob-e00pkkmejr3vdcmdc8",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k143/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "1d8e6f90667eb1bf8f9c201b80306902c6a70890e0a06d115f32fcdad5b0d8fa",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    "k11": {
+      "id": "k11",
+      "name": "Hugo",
+      "job_id": "aijob-e00dxvz0h1kypkf5sa",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k11/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "f0e1298d5a96560f48fbe44a8ceb7f31c9681e2d8d789fb33c9cb007e96633e1",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k13": {
+      "id": "k13",
+      "name": "Nils",
+      "job_id": "aijob-e00dxvz0h1kypkf5sa",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k13/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 492,
+      "tokens_out": 59,
+      "image_sha256": "1e9f6e080eb9f903c745767d08fdf6740137bf073d498cf8044d4d9d676f1578",
+      "reasons": [
+        "There are signatures visible in the image ('Cortrium' and 'Dega')."
+      ],
+      "fix": "Add 'no signature' or 'no text' to the prompt to avoid signatures or other text appearing in the image."
+    },
+    "k10": {
+      "id": "k10",
+      "name": "Isla",
+      "job_id": "aijob-e00dxvz0h1kypkf5sa",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k10/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 492,
+      "tokens_out": 79,
+      "image_sha256": "c3003b15f532546d01d8d68b8f01b5721b7b9109872055e426e4fff9beae1fd0",
+      "reasons": [
+        "There are readable words on the pages of the storybook.",
+        "There are logos/signatures in the bottom corners of the image."
+      ],
+      "fix": "Revise the prompt to explicitly state 'The storybook pages should be blank or contain only abstract illustrations, no readable text.' and 'Do not include any signatures or logos.'"
+    },
+    "k15": {
+      "id": "k15",
+      "name": "Erik",
+      "job_id": "aijob-e00dxvz0h1kypkf5sa",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k15/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "802e2829e9a6f536261a645fcf0baf7ded27e864e169b49c9aba6cb87d11127c",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k16": {
+      "id": "k16",
+      "name": "Linnea",
+      "job_id": "aijob-e00dxvz0h1kypkf5sa",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k16/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "2541b27932906703c286905d939e6cdfb65938fa9a92d6b664b891e2c5939d71",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    "k18": {
+      "id": "k18",
+      "name": "Saga",
+      "job_id": "aijob-e00dxvz0h1kypkf5sa",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k18/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "e35acc4d37039f3474159e57f70b2dd447aba6ed0d5efd3d824b498ac210bb92",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k17": {
+      "id": "k17",
+      "name": "Oscar",
+      "job_id": "aijob-e00dxvz0h1kypkf5sa",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k17/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 81,
+      "image_sha256": "64b1170fd2411ad24e51f01918ac09fbedfe13a4be98686169d07d3939c2b859",
+      "reasons": [
+        "There are logos present in the bottom left and right corners of the image."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no signatures, watermarks, or logos'. For example: 'Storybook scene: Imugi, a little purple baby dragon, playing with a drum. No signatures, watermarks, or logos.'"
+    },
+    "k12": {
+      "id": "k12",
+      "name": "Vera",
+      "job_id": "aijob-e00dxvz0h1kypkf5sa",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k12/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "9e034e9f99ad6e3dbf04b03c3518a2abed5b7761320178015cf2e7f977451434",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k20": {
+      "id": "k20",
+      "name": "Elsa",
+      "job_id": "aijob-e00dxvz0h1kypkf5sa",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k20/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 492,
+      "tokens_out": 56,
+      "image_sha256": "367ca8fab8f83505f4e6a86528024fb848379c23a969a3a759ad6c89c3739500",
+      "reasons": [
+        "There are readable words/a logo in the bottom right corner of the image."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no signatures, watermarks, or text' and regenerate the image."
+    },
+    "k21": {
+      "id": "k21",
+      "name": "Bjorn",
+      "job_id": "aijob-e00dxvz0h1kypkf5sa",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k21/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "b6bc44eae3c0d153afd3a7aaa5b405e7f2f6808345a91e96edd6ca8a9fd22005",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k24": {
+      "id": "k24",
+      "name": "Alma",
+      "job_id": "aijob-e00dxvz0h1kypkf5sa",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k24/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 492,
+      "tokens_out": 26,
+      "image_sha256": "8a4130f5b4f96780c2cf70e7e75817497479bd9a202db00ea776b7f9a2166b41",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k23": {
+      "id": "k23",
+      "name": "Arvid",
+      "job_id": "aijob-e00dxvz0h1kypkf5sa",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k23/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 53,
+      "image_sha256": "a24473756349e2187237a0dcbd9e1451387119378cf055b424700e471f88ed64",
+      "reasons": [
+        "There is a signature/logo in the bottom right corner of the image."
+      ],
+      "fix": "Revise the prompt to explicitly state 'Must not show: signatures, watermarks, or logos.'"
+    },
+    "k149": {
+      "id": "k149",
+      "name": "Carter",
+      "job_id": "aijob-e00pkkmejr3vdcmdc8",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k149/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 492,
+      "tokens_out": 85,
+      "image_sha256": "20656cfd7c48b6cf99480518f510e87bf66387cbd1128cba2d79aec67bbb061c",
+      "reasons": [
+        "There is a logo visible in the bottom right corner.",
+        "The action figures are not clearly identifiable as 'Superhero' action figures - they are more generally robot toys."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no logos' and to request action figures that are clearly recognizable as superheroes (e.g., Superman, Batman, Wonder Woman)."
+    },
+    "k07": {
+      "id": "k07",
+      "name": "Oliver",
+      "job_id": "aijob-e00dxvz0h1kypkf5sa",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k07/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 492,
+      "tokens_out": 80,
+      "image_sha256": "9729a908ff1314f5f0208b6416a31e6226f2e247c4200a46f19888c5c4846e2a",
+      "reasons": [
+        "There are signatures visible in the image ('Coryvan' and another signature in the bottom right corner') which are readable words and therefore violate the 'Must not show: readable words' requirement."
+      ],
+      "fix": "Add 'no signature' or 'no text' to the prompt to avoid the inclusion of signatures or other readable text."
+    },
+    "k141": {
+      "id": "k141",
+      "name": "Xara",
+      "job_id": "aijob-e00pkkmejr3vdcmdc8",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g6/cards/k141/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 116,
+      "image_sha256": "9ffa9b06951ac128c456717af80cef4ca4b59503fc9a30ba291899cec2478bf6",
+      "reasons": [
+        "There are readable words on the dollhouse ('LAB' and other text).",
+        "There is a signature/logo in the bottom right corner."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no text on objects' and 'no signatures or logos'. For example: 'Storybook scene: Imugi, a little purple baby dragon, playing with dollhouse. Must show: a purple baby dragon; this gift: dollhouse. Must not show: people, readable words, logos, signatures.'"
+    },
+    "k14": {
+      "id": "k14",
+      "name": "Astrid",
+      "job_id": "aijob-e00dxvz0h1kypkf5sa",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k14/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 492,
+      "tokens_out": 84,
+      "image_sha256": "2cbfa2913b83072b61b2a204e33937108a83039636b66eb558cab8858182ae1a",
+      "reasons": [
+        "There are readable words on the dollhouse ('LRC' and potentially others).",
+        "There appears to be a signature/logo in the bottom right corner."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no text' and 'no signatures or logos'. Consider adding 'simple background' to avoid details that might lead to unwanted text."
+    },
+    "k22": {
+      "id": "k22",
+      "name": "Maja",
+      "job_id": "aijob-e00dxvz0h1kypkf5sa",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k22/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 68,
+      "image_sha256": "7782a1889a942ac513c60db641eda008c9e24e79213d355ae61d271eb984895c",
+      "reasons": [
+        "The diary contains readable words.",
+        "There is a signature/logo in the bottom right corner."
+      ],
+      "fix": "Revise the prompt to explicitly state 'The diary pages should be blank or contain illegible scribbles.' and 'Do not include any signatures or logos.'"
+    },
+    "k19": {
+      "id": "k19",
+      "name": "Viktor",
+      "job_id": "aijob-e00dxvz0h1kypkf5sa",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k19/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 492,
+      "tokens_out": 109,
+      "image_sha256": "8927a37c07ad4745172ae5c9f72649c75f6d7f70515f6c0a87f7c92f0f078533",
+      "reasons": [
+        "There are readable words on the science kit.",
+        "There is a signature/logo in the bottom right corner."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no text' and 'no signatures/logos'. For example: 'Storybook scene: Imugi, a little purple baby dragon, playing with a science kit. Must show: a purple baby dragon; this gift: a science kit. Must not show: people, readable words, logos, signatures.'"
+    },
+    "k25": {
+      "id": "k25",
+      "name": "Will",
+      "job_id": "aijob-e00dxvz0h1kypkf5sa",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g1-resume/cards/k25/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 488,
+      "tokens_out": 78,
+      "image_sha256": "3d5cdbbe5d210b98b060f4a8c3c4a5bcd84efea5c2799ea6e45e9c4340e69ffa",
+      "reasons": [
+        "There are readable words on the book spines.",
+        "There appears to be a logo in the bottom right corner."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no text on the books' and 'no logos or watermarks'. Consider adding 'simple book designs' to encourage the model to avoid detailed text."
+    },
+    "k151": {
+      "id": "k151",
+      "name": "Xara",
+      "job_id": "aijob-e00tpjajwhaq4qk9w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k151/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "eac404bda726a2c23fff6a3db0755b8a83d0539cb2393170abf20895853aaa13",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k158": {
+      "id": "k158",
+      "name": "Jake",
+      "job_id": "aijob-e00tpjajwhaq4qk9w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k158/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "627bc347cf268b6b49d3c76f6286692806cc46d75db5cca7bca87db277320613",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    "k152": {
+      "id": "k152",
+      "name": "Owen",
+      "job_id": "aijob-e00tpjajwhaq4qk9w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k152/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 82,
+      "image_sha256": "9719f78a6b8fe5bf4a363be4ca6e5bf02319d4755f134481db3932c677c9c4a0",
+      "reasons": [
+        "The recipe book appears to have some readable text on the pages.",
+        "There is a logo/signature in the bottom right corner."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no text on the book pages' and 'no signatures or logos'. Consider adding 'simple shapes or patterns' to the book pages instead of text."
+    },
+    "k156": {
+      "id": "k156",
+      "name": "Owen",
+      "job_id": "aijob-e00tpjajwhaq4qk9w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k156/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 488,
+      "tokens_out": 26,
+      "image_sha256": "582b5f741d0473472eca3a141b53390f68e2da774bf81f49342a491b9dfd78e2",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k153": {
+      "id": "k153",
+      "name": "Xander",
+      "job_id": "aijob-e00tpjajwhaq4qk9w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k153/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "12cd9af3e65012c82a90de0368f2255f606c44d6d518899cec137aa91bb92068",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    "k157": {
+      "id": "k157",
+      "name": "Daisy",
+      "job_id": "aijob-e00tpjajwhaq4qk9w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k157/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 498,
+      "tokens_out": 26,
+      "image_sha256": "c654da19ea4087441fc8e32b6bdfd8a33ffdde83597d5119d15d35c48b591882",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k160": {
+      "id": "k160",
+      "name": "Jake",
+      "job_id": "aijob-e00tpjajwhaq4qk9w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k160/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "b04a08f0b0744ae02f70fc4a0a4dbb5ebf466802ea99b8eee44f40bbecb5b586",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k159": {
+      "id": "k159",
+      "name": "Ian",
+      "job_id": "aijob-e00tpjajwhaq4qk9w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k159/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 488,
+      "tokens_out": 26,
+      "image_sha256": "582b5f741d0473472eca3a141b53390f68e2da774bf81f49342a491b9dfd78e2",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k155": {
+      "id": "k155",
+      "name": "Henry",
+      "job_id": "aijob-e00tpjajwhaq4qk9w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k155/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 488,
+      "tokens_out": 61,
+      "image_sha256": "c55843f7a4946ba7345f133dd6084589c0f8cff389c50d5cc8a417d9a45e8976",
+      "reasons": [
+        "There is a signature at the bottom right of the image which is a logo and should not be present."
+      ],
+      "fix": "Add 'no signature' or 'no logos' to the 'Must not show' section of the prompt."
+    },
+    "k154": {
+      "id": "k154",
+      "name": "Tina",
+      "job_id": "aijob-e00tpjajwhaq4qk9w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k154/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 488,
+      "tokens_out": 72,
+      "image_sha256": "db03f14014364299ad8152824c3b160eb2085eff9433bcb31fcd063245d72c4e",
+      "reasons": [
+        "There are readable words in the scrapbook.",
+        "There appears to be a logo in the bottom right corner."
+      ],
+      "fix": "Revise the prompt to explicitly state 'The scrapbook pages should contain abstract patterns and scribbles, not readable text.' and 'Do not include any logos or signatures.'"
+    },
+    "k164": {
+      "id": "k164",
+      "name": "Maya",
+      "job_id": "aijob-e00tpjajwhaq4qk9w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k164/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 73,
+      "image_sha256": "625ae81968b11f49aa6a8e0327c052a1cd04a0ae65d11c95d3f829102db050d7",
+      "reasons": [
+        "The gift shown is boots, not dance shoes.",
+        "There is a logo in the bottom right corner."
+      ],
+      "fix": "Change 'Dance shoes' to 'boots' in the prompt. Remove the logo from the prompt by adding 'no logos' to the 'Must not show' section."
+    },
+    "k166": {
+      "id": "k166",
+      "name": "Liam",
+      "job_id": "aijob-e00tpjajwhaq4qk9w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k166/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "553043afb4dc249f3eb9af367d3174fd4ba6c1d09bf6b7974b7fc28aac7b221e",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k162": {
+      "id": "k162",
+      "name": "Mia",
+      "job_id": "aijob-e00tpjajwhaq4qk9w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k162/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 85,
+      "image_sha256": "130d204392b62266ce4d36543a9df07893b31b9966e61028d4e62dd382eb8c1a",
+      "reasons": [
+        "There is a signature visible in the bottom right corner, which is a logo.",
+        "There are scribbles on the open book that could be interpreted as readable words."
+      ],
+      "fix": "Revise the prompt to explicitly state 'Must not show: signatures, writing'. Also, emphasize the need for a blank page or abstract doodles instead of anything resembling letters."
+    },
+    "k161": {
+      "id": "k161",
+      "name": "Frank",
+      "job_id": "aijob-e00tpjajwhaq4qk9w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k161/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 488,
+      "tokens_out": 61,
+      "image_sha256": "c55843f7a4946ba7345f133dd6084589c0f8cff389c50d5cc8a417d9a45e8976",
+      "reasons": [
+        "There is a signature at the bottom right of the image which is a logo and should not be present."
+      ],
+      "fix": "Add 'no signature' or 'no logos' to the 'Must not show' section of the prompt."
+    },
+    "k165": {
+      "id": "k165",
+      "name": "Vera",
+      "job_id": "aijob-e00tpjajwhaq4qk9w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k165/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "d31e18c1ce761dcd1a310d5fb3e62966dc1aa7cc8f6a67eef9c2884843b13fe0",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the brief."
+    },
+    "k172": {
+      "id": "k172",
+      "name": "Noah",
+      "job_id": "aijob-e00tpjajwhaq4qk9w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k172/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "2541b27932906703c286905d939e6cdfb65938fa9a92d6b664b891e2c5939d71",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k169": {
+      "id": "k169",
+      "name": "George",
+      "job_id": "aijob-e00tpjajwhaq4qk9w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k169/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 492,
+      "tokens_out": 26,
+      "image_sha256": "ec412946189e9dbca680d33358fa3cbacd56f7a57f00683f4139d59171989197",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k173": {
+      "id": "k173",
+      "name": "Felix",
+      "job_id": "aijob-e00tpjajwhaq4qk9w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k173/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 492,
+      "tokens_out": 26,
+      "image_sha256": "5c0524ad9e666e71506d84dbcc1046cbf19cc77d420131c923b0df5b1c14508b",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k170": {
+      "id": "k170",
+      "name": "Sam",
+      "job_id": "aijob-e00tpjajwhaq4qk9w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k170/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 73,
+      "image_sha256": "625ae81968b11f49aa6a8e0327c052a1cd04a0ae65d11c95d3f829102db050d7",
+      "reasons": [
+        "The gift shown is boots, not dance shoes.",
+        "There is a logo in the bottom right corner."
+      ],
+      "fix": "Change 'Dance shoes' to 'boots' in the prompt. Remove the logo from the prompt by adding 'no logos' to the 'Must not show' section."
+    },
+    "k163": {
+      "id": "k163",
+      "name": "Will",
+      "job_id": "aijob-e00tpjajwhaq4qk9w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k163/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 488,
+      "tokens_out": 109,
+      "image_sha256": "058089f6b1a3f0be4843be38bf9c5b9c1fc6ca2b6321f10dd4e94d7892e18061",
+      "reasons": [
+        "There are readable words on the spines of the books in the bookcase.",
+        "There are logos/signatures in the bottom corners of the image."
+      ],
+      "fix": "Revise the prompt to explicitly state 'books with unreadable titles' and 'no signatures or logos'. For example: 'Storybook scene: Imugi, a little purple baby dragon, playing with a bookcase filled with books with unreadable titles. Must not show: people, readable words, logos, signatures.'"
+    },
+    "k167": {
+      "id": "k167",
+      "name": "Nate",
+      "job_id": "aijob-e00tpjajwhaq4qk9w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k167/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 504,
+      "tokens_out": 114,
+      "image_sha256": "ed545586f245fe23d31a5aaf09d400ddfa7aef445873fdad35c1410c3c941215",
+      "reasons": [
+        "There is a signature/logo visible in the bottom right and left corners of the image.",
+        "The filament is colorful, but doesn't appear to be 3D printer filament - it looks more like yarn or string."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no signatures, watermarks, or logos'. Also, specify that the filament should be plastic and resemble 3D printer filament (e.g., 'a spool of brightly colored plastic 3D printer filament')."
+    },
+    "k175": {
+      "id": "k175",
+      "name": "Penny",
+      "job_id": "aijob-e00tpjajwhaq4qk9w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k175/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "b04a08f0b0744ae02f70fc4a0a4dbb5ebf466802ea99b8eee44f40bbecb5b586",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k168": {
+      "id": "k168",
+      "name": "Kate",
+      "job_id": "aijob-e00tpjajwhaq4qk9w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k168/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 135,
+      "image_sha256": "45f386672499f16e857348ee3a70f3ae4b6ad4faf34e0e600bc925868187b421",
+      "reasons": [
+        "The illustration shows a person (a little girl) which is explicitly forbidden in 'Must not show: people'.",
+        "The prompt asks for a Princess dress to be a gift, implying it should be interacted with by the dragon, but the girl is wearing it."
+      ],
+      "fix": "Rewrite the prompt to be: 'Storybook scene: Imugi, a little purple baby dragon, interacting with a Princess dress. The dress should be lying on the floor or being held by the dragon. Must show: a purple baby dragon; a Princess dress. Must not show: people, readable words, logos.'"
+    },
+    "k171": {
+      "id": "k171",
+      "name": "Tom",
+      "job_id": "aijob-e00tpjajwhaq4qk9w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k171/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 504,
+      "tokens_out": 135,
+      "image_sha256": "a6a0419f876c1cd12d2818a491d1e0aa6d49f8a9f78cd55f80e201242600e349",
+      "reasons": [
+        "The magic kit is present, but doesn't clearly show a top hat and wand. It looks more like a box with potions and a spoon.",
+        "There are readable words on the side of the box."
+      ],
+      "fix": "Revise the prompt to specifically request a magic kit *containing* a top hat and wand, and emphasize that there should be no readable text in the image. For example: 'Storybook scene: Imugi, a little purple baby dragon, playing with a magic kit *containing a top hat and wand*. The kit should be clearly visible. No readable words or logos.'"
+    },
+    "k174": {
+      "id": "k174",
+      "name": "Riley",
+      "job_id": "aijob-e00tpjajwhaq4qk9w4",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g7/cards/k174/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 122,
+      "image_sha256": "07e74ec748202dc3399e5bab996c12652a8c8297d514041f3bfc9bbee8dcecb1",
+      "reasons": [
+        "There are readable words on the screen of the coding kit.",
+        "The coding kit is not clearly defined as a 'kit' - it appears to be a single device with some attached blocks. It needs to look more like a collection of components for coding."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no text on the screen' and 'a coding kit consisting of a central device and various colorful blocks, wires, and sensors'. Also, emphasize the 'kit' aspect to ensure it's not just a single device."
+    },
+    "k178": {
+      "id": "k178",
+      "name": "Wendy",
+      "job_id": "aijob-e00h55qzhsv4xzvfak",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k178/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "ed9bd46675a4c518a12848df4f7f48876b7c03fea74e624f9b74439bde5fdd36",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k183": {
+      "id": "k183",
+      "name": "Lily",
+      "job_id": "aijob-e00h55qzhsv4xzvfak",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k183/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 494,
+      "tokens_out": 26,
+      "image_sha256": "b336c314e6c29299a4702927afe240d969df1a0bb2f7816cf87b46cffd38a8cb",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k182": {
+      "id": "k182",
+      "name": "Sara",
+      "job_id": "aijob-e00h55qzhsv4xzvfak",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k182/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 494,
+      "tokens_out": 26,
+      "image_sha256": "b336c314e6c29299a4702927afe240d969df1a0bb2f7816cf87b46cffd38a8cb",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k177": {
+      "id": "k177",
+      "name": "Peter",
+      "job_id": "aijob-e00h55qzhsv4xzvfak",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k177/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 494,
+      "tokens_out": 26,
+      "image_sha256": "226be95a537c9919f62330cceb6d5fc9bc22ac9beca0d2364ec01ebe55cf98fb",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k181": {
+      "id": "k181",
+      "name": "Yuki",
+      "job_id": "aijob-e00h55qzhsv4xzvfak",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k181/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "12f07056d24a86715bb4fa7756c42e63223724c4ff30f25cd7eaf30b5532676e",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k176": {
+      "id": "k176",
+      "name": "Frank",
+      "job_id": "aijob-e00h55qzhsv4xzvfak",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k176/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 64,
+      "image_sha256": "64c49c26690560f6ba07bb63f926fd9f92f9d60edb1b1b2e46507775057856ee",
+      "reasons": [
+        "There are readable words on the comic books.",
+        "There are logos on the comic books."
+      ],
+      "fix": "Regenerate the image, ensuring the comic books have no readable text or logos. Focus on abstract designs or patterns on the covers instead."
+    },
+    "k180": {
+      "id": "k180",
+      "name": "Charlie",
+      "job_id": "aijob-e00h55qzhsv4xzvfak",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k180/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 488,
+      "tokens_out": 72,
+      "image_sha256": "db03f14014364299ad8152824c3b160eb2085eff9433bcb31fcd063245d72c4e",
+      "reasons": [
+        "There are readable words in the scrapbook.",
+        "There appears to be a logo in the bottom right corner."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no text or writing' and 'no signatures or logos'.  Also, emphasize the scrapbook should have blank or abstract pages."
+    },
+    "k179": {
+      "id": "k179",
+      "name": "Hugo",
+      "job_id": "aijob-e00h55qzhsv4xzvfak",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k179/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 77,
+      "image_sha256": "85087ba8ea3f00c918d51ba7c1138bfdc5b08ff6ad593e9630961cb182408808",
+      "reasons": [
+        "The illustration does not show a fairy wand.",
+        "The illustration shows a signature which could be considered a logo."
+      ],
+      "fix": "Revise the prompt to explicitly request the dragon to be *holding* or *playing with* a fairy wand. Add 'no signature' to the 'Must not show' list."
+    },
+    "k186": {
+      "id": "k186",
+      "name": "Charlie",
+      "job_id": "aijob-e00h55qzhsv4xzvfak",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k186/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 488,
+      "tokens_out": 26,
+      "image_sha256": "bd1b68ce60d2a986fb1121a2aaadfc920bb2bcd8925bf4a455988af41ef33e57",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k185": {
+      "id": "k185",
+      "name": "Ethan",
+      "job_id": "aijob-e00h55qzhsv4xzvfak",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k185/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 488,
+      "tokens_out": 26,
+      "image_sha256": "7e7b35818122863b6922bec01b544da3542cccfb35da10abcc76e6611e8c617c",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k187": {
+      "id": "k187",
+      "name": "Zara",
+      "job_id": "aijob-e00h55qzhsv4xzvfak",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k187/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 492,
+      "tokens_out": 26,
+      "image_sha256": "830f483db1e2bcc78ca67a473331adb5306781fee8f0ace13f650f6d474277e4",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k184": {
+      "id": "k184",
+      "name": "Kara",
+      "job_id": "aijob-e00h55qzhsv4xzvfak",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k184/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 97,
+      "image_sha256": "9719f78a6b8fe5bf4a363be4ca6e5bf02319d4755f134481db3932c677c9c4a0",
+      "reasons": [
+        "The book appears to be a regular book, not specifically a recipe book.",
+        "There is a signature/logo in the bottom right corner."
+      ],
+      "fix": "Revise the prompt to explicitly state the book should *look* like a recipe book (e.g., with illustrations of food, or a specific layout). Add 'no signature' or 'no logos' to the 'Must not show' section."
+    },
+    "k190": {
+      "id": "k190",
+      "name": "Eva",
+      "job_id": "aijob-e00h55qzhsv4xzvfak",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k190/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 68,
+      "image_sha256": "8b4a32d384a1f5a73ed7eb47d2eca7e38d28a3657ae37de493da3c03c7248c98",
+      "reasons": [
+        "The dragon is playing with a book, not a photo album.",
+        "There are readable words in the book."
+      ],
+      "fix": "Change 'photo album' to 'book' in the prompt. Add 'unreadable text' to the 'Must not show' section."
+    },
+    "k188": {
+      "id": "k188",
+      "name": "Yuki",
+      "job_id": "aijob-e00h55qzhsv4xzvfak",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k188/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 496,
+      "tokens_out": 74,
+      "image_sha256": "6ddde347fefd492b268005ed6eeba316c5a4cb5fa09ce14ee899a3cd49d18322",
+      "reasons": [
+        "There is a signature with readable words at the bottom right of the image.",
+        "There is a signature with readable words at the bottom left of the image."
+      ],
+      "fix": "Add 'no signature' or 'no text' to the prompt to avoid any signatures or readable words appearing in the image."
+    },
+    "k189": {
+      "id": "k189",
+      "name": "Brooke",
+      "job_id": "aijob-e00h55qzhsv4xzvfak",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k189/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 79,
+      "image_sha256": "c561f54dc34781c1b69868ae912027fe8f32c4e0b7d3744d67cd44808b471c92",
+      "reasons": [
+        "The illustration shows a purple baby dragon, but does not show a ballet outfit.",
+        "There are signatures visible which are logos."
+      ],
+      "fix": "Revise the prompt to explicitly request the dragon be *wearing* or *playing with* a ballet outfit. Add 'no signatures' to the 'must not show' list."
+    },
+    "k192": {
+      "id": "k192",
+      "name": "Alice",
+      "job_id": "aijob-e00h55qzhsv4xzvfak",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k192/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 492,
+      "tokens_out": 26,
+      "image_sha256": "ec412946189e9dbca680d33358fa3cbacd56f7a57f00683f4139d59171989197",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k196": {
+      "id": "k196",
+      "name": "Riley",
+      "job_id": "aijob-e00h55qzhsv4xzvfak",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k196/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 492,
+      "tokens_out": 26,
+      "image_sha256": "5c0524ad9e666e71506d84dbcc1046cbf19cc77d420131c923b0df5b1c14508b",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k194": {
+      "id": "k194",
+      "name": "Bella",
+      "job_id": "aijob-e00h55qzhsv4xzvfak",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k194/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 500,
+      "tokens_out": 26,
+      "image_sha256": "bd9dbb1f69fd97f113bbf5b3bfff6f1e787c6cf9943597356283deb06e2bfb54",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k197": {
+      "id": "k197",
+      "name": "Tom",
+      "job_id": "aijob-e00h55qzhsv4xzvfak",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k197/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "c57dd008ed3fe126e1faa98b09f5a9be3be4d18182415839ce8599c3a7b99cd8",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    "k199": {
+      "id": "k199",
+      "name": "Frank",
+      "job_id": "aijob-e00h55qzhsv4xzvfak",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k199/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 490,
+      "tokens_out": 26,
+      "image_sha256": "9e733630f3ffa14c842900fc24fdc420f2a489d731c4598e32194f16f7e6dc0b",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the brief."
+    },
+    "k191": {
+      "id": "k191",
+      "name": "Bella",
+      "job_id": "aijob-e00h55qzhsv4xzvfak",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k191/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 492,
+      "tokens_out": 162,
+      "image_sha256": "2f03ecac514a8906cabbac7e6ab3087d0fad76141d770d096bad650ff3e55479",
+      "reasons": [
+        "The 'star projector' is represented as a single star, not a projector that *projects* stars. It needs to be a device that emits light and star patterns.",
+        "There is a signature visible in the bottom right corner, which is a logo."
+      ],
+      "fix": "Revise the prompt to specifically request a device that projects stars, not just a star shape. Add 'no signature' to the 'Must not show' list. For example: 'Storybook scene: Imugi, a little purple baby dragon, playing with a star projector that is projecting stars onto the wall. Must show: a purple baby dragon; this gift: a star projector projecting stars. Must not show: people, readable words, logos, signatures.'"
+    },
+    "k195": {
+      "id": "k195",
+      "name": "Olivia",
+      "job_id": "aijob-e00h55qzhsv4xzvfak",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k195/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 504,
+      "tokens_out": 126,
+      "image_sha256": "ed545586f245fe23d31a5aaf09d400ddfa7aef445873fdad35c1410c3c941215",
+      "reasons": [
+        "There is a signature/logo visible in the bottom right and left corners of the image.",
+        "The filament is colorful, but doesn't appear to be 3D printer filament - it looks more like yarn or string."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no signatures or logos' and '3D printer filament, not yarn or string'. For example: 'Storybook scene: Imugi, a little purple baby dragon, playing with a spool of colorful 3D printer filament. No signatures, logos, or readable text.'"
+    },
+    "k200": {
+      "id": "k200",
+      "name": "Bella",
+      "job_id": "aijob-e00h55qzhsv4xzvfak",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k200/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 492,
+      "tokens_out": 86,
+      "image_sha256": "20656cfd7c48b6cf99480518f510e87bf66387cbd1128cba2d79aec67bbb061c",
+      "reasons": [
+        "There is a logo in the bottom right corner.",
+        "The action figures are not clearly identifiable as 'Superhero' action figures - they are robot-like."
+      ],
+      "fix": "Revise the prompt to explicitly state 'no logos' and to describe the action figures as clearly representing superheroes (e.g., 'action figures of classic superheroes like Superman and Batman')."
+    },
+    "k193": {
+      "id": "k193",
+      "name": "Bella",
+      "job_id": "aijob-e00h55qzhsv4xzvfak",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k193/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 151,
+      "image_sha256": "dd5af88fa2568ef3e43eacd053b57285ab7aee9fe1350ca7e1e2ac189a690c15",
+      "reasons": [
+        "The prompt asks for Imugi playing *with* Unicorns, but the illustration shows a purple baby dragon with a unicorn *horn* and another purple baby dragon. It's a misinterpretation of 'Unicorns' as a creature type rather than individual animals to play with.",
+        "The prompt asks for 'Unicorns' as a gift or plaything, but the image depicts a dragon *as* a unicorn."
+      ],
+      "fix": "Rewrite the prompt to be more specific: 'Storybook scene: Imugi, a little purple baby dragon, playing with several Unicorns in a snowy landscape. The Unicorns should be separate creatures, not part of the dragon itself.'"
+    },
+    "k198": {
+      "id": "k198",
+      "name": "Iris",
+      "job_id": "aijob-e00h55qzhsv4xzvfak",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-imugi-200/g8/cards/k198/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 490,
+      "tokens_out": 154,
+      "image_sha256": "45f386672499f16e857348ee3a70f3ae4b6ad4faf34e0e600bc925868187b421",
+      "reasons": [
+        "The illustration shows a person (a little girl) which is explicitly forbidden in 'Must not show: people'.",
+        "The princess dress is being worn by a person, not being played with by the dragon."
+      ],
+      "fix": "Revise the prompt to specifically state the dragon is *playing with* the dress, and to emphasize the absence of people. For example: 'Storybook scene: Imugi, a little purple baby dragon, playing with a Princess dress. The dress should be separate from any character, perhaps lying on the floor or being held by the dragon. Must show: a purple baby dragon; this gift: Princess dress. Must not show: people, readable words, logos.'"
+    }
+  }
+}
